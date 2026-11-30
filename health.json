@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29 10:09:45",
+  "updated": "2026-11-30 10:51:49",
   "jar": {
     "md5": "62c4d3d61fb1b3c5d3ce8fad3a6d966c",
     "size_mb": 1.63,
     "declared_match": true,
-    "changed": true
+    "changed": false
   },
   "sites": {
     "total": 168,
@@ -23,16 +23,16 @@
     "lines": 507,
     "computed_lines": 507,
     "stale": false,
-    "channels": 352,
-    "measured_now": 229,
-    "inherited_kbps": 11,
-    "carry_alive": 5,
-    "carry_gone": 153,
-    "carry_kept": 150,
+    "channels": 349,
+    "measured_now": 201,
+    "inherited_kbps": 40,
+    "carry_alive": 3,
+    "carry_gone": 156,
+    "carry_kept": 148,
     "carry_expired": 0,
-    "median_kbps": 1369,
-    "p10_kbps": 383,
-    "slow_tagged": 54
+    "median_kbps": 1548,
+    "p10_kbps": 456,
+    "slow_tagged": 43
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -56,7 +56,7 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-11-29 10:10:08",
+    "probed_at": "2026-11-30 10:52:09",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 17,
@@ -90,7 +90,7 @@
       "山海情": 9
     },
     "config_ok": true,
-    "rebuilt_at": "2026-11-29 10:10:08",
+    "rebuilt_at": "2026-11-30 10:52:09",
     "config_sites": 9,
     "config_parses": 12,
     "auto": {
