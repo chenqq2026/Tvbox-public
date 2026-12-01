@@ -90,6 +90,17 @@
         "gh-proxy": 0.995,
         "raw": 17.776
       }
+    },
+    {
+      "date": "2026-12-01 12:02:43",
+      "best": "gh-proxy",
+      "gain": 0.0,
+      "decision": "保持（最快即当前）",
+      "scores": {
+        "ghfast": 10.542,
+        "gh-proxy": 3.456,
+        "raw": null
+      }
     }
   ]
 }
