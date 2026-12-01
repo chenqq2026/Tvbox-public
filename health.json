@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-30 10:51:49",
+  "updated": "2026-12-01 18:06:44",
   "jar": {
-    "md5": "62c4d3d61fb1b3c5d3ce8fad3a6d966c",
+    "md5": "3869d9bafa3b567870dcd038b0ed336b",
     "size_mb": 1.63,
     "declared_match": true,
-    "changed": false
+    "changed": true
   },
   "sites": {
-    "total": 168,
+    "total": 169,
     "cms": 21,
-    "spider": 146,
+    "spider": 147,
     "cms_dead_today": [
       "🐯虎牙采集·ok线路1"
     ]
@@ -23,16 +23,16 @@
     "lines": 507,
     "computed_lines": 507,
     "stale": false,
-    "channels": 349,
-    "measured_now": 201,
-    "inherited_kbps": 40,
-    "carry_alive": 3,
-    "carry_gone": 156,
-    "carry_kept": 148,
+    "channels": 348,
+    "measured_now": 189,
+    "inherited_kbps": 45,
+    "carry_alive": 2,
+    "carry_gone": 158,
+    "carry_kept": 152,
     "carry_expired": 0,
-    "median_kbps": 1548,
-    "p10_kbps": 456,
-    "slow_tagged": 43
+    "median_kbps": 1374,
+    "p10_kbps": 383,
+    "slow_tagged": 56
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -56,7 +56,7 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-11-30 10:52:09",
+    "probed_at": "2026-12-01 18:07:07",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 17,
@@ -90,7 +90,7 @@
       "山海情": 9
     },
     "config_ok": true,
-    "rebuilt_at": "2026-11-30 10:52:09",
+    "rebuilt_at": "2026-12-01 18:07:07",
     "config_sites": 9,
     "config_parses": 12,
     "auto": {
