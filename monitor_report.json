@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01 18:07:07",
+  "checked_at": "2026-12-03 00:55:55",
   "scope": "产物完整性 + 通道固化（CI 不做测速/不切通道）",
   "targets": [
     {
@@ -7,7 +7,7 @@
       "file": "config_all.json",
       "field": "sites",
       "ok": true,
-      "count": 169
+      "count": 172
     },
     {
       "name": "精简 config_lite",
