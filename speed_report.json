@@ -1,43 +1,43 @@
 {
-  "checked_at": "2026-12-01 12:02:43",
+  "checked_at": "2026-12-02 12:03:19",
   "scores": {
-    "ghfast": 10.542,
-    "gh-proxy": 3.456,
+    "ghfast": 4.781,
+    "gh-proxy": 0.959,
     "raw": null
   },
   "details": {
     "ghfast": {
       "jar/spider.jar": {
-        "median_s": 12.832,
+        "median_s": 5.674,
         "samples": [
-          19.945,
-          5.719
+          3.827,
+          7.521
         ],
         "weight": 0.8
       },
       "config_all.json": {
-        "median_s": 1.382,
+        "median_s": 1.208,
         "samples": [
-          1.826,
-          0.937
+          1.236,
+          1.181
         ],
         "weight": 0.2
       }
     },
     "gh-proxy": {
       "jar/spider.jar": {
-        "median_s": 4.028,
+        "median_s": 1.076,
         "samples": [
-          7.154,
-          0.901
+          1.237,
+          0.915
         ],
         "weight": 0.8
       },
       "config_all.json": {
-        "median_s": 1.17,
+        "median_s": 0.493,
         "samples": [
-          1.361,
-          0.979
+          0.612,
+          0.374
         ],
         "weight": 0.2
       }
