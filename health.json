@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-03 00:55:33",
+  "updated": "2026-12-04 05:07:35",
   "jar": {
-    "md5": "532f1eda7e59efac9736776f26709235",
+    "md5": "bfdac9a726aa47271524507d0e62b8e7",
     "size_mb": 1.63,
     "declared_match": true,
     "changed": true
   },
   "sites": {
-    "total": 172,
+    "total": 171,
     "cms": 21,
-    "spider": 150,
+    "spider": 149,
     "cms_dead_today": [
       "🐯虎牙采集·ok线路1"
     ]
   },
   "parses": {
     "total": 30,
-    "alive": 14,
+    "alive": 16,
     "tested": 29
   },
   "live": {
-    "lines": 507,
-    "computed_lines": 507,
+    "lines": 508,
+    "computed_lines": 508,
     "stale": false,
-    "channels": 349,
-    "measured_now": 214,
-    "inherited_kbps": 20,
-    "carry_alive": 8,
-    "carry_gone": 159,
-    "carry_kept": 157,
+    "channels": 350,
+    "measured_now": 199,
+    "inherited_kbps": 9,
+    "carry_alive": 5,
+    "carry_gone": 187,
+    "carry_kept": 180,
     "carry_expired": 0,
-    "median_kbps": 1381,
-    "p10_kbps": 304,
-    "slow_tagged": 68
+    "median_kbps": 1616,
+    "p10_kbps": 459,
+    "slow_tagged": 45
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
     "ok": true,
-    "sites": 549,
+    "sites": 552,
     "lives": 17,
     "jar_mirrored": true,
     "jar_reused": false
@@ -56,7 +56,7 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-03 00:55:55",
+    "probed_at": "2026-12-04 05:08:01",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 17,
@@ -64,8 +64,8 @@
     "keep_parses": 12,
     "zero_hit_sites": [
       "影视 • 天涯",
-      "🐉┃索尼┃高清·ok线路1",
       "影视 • 卧龙资源[直连]",
+      "🐉┃索尼┃高清·ok线路1",
       "影视 • 金蝉",
       "影视 • 小绵阳"
     ],
@@ -90,7 +90,7 @@
       "山海情": 9
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-03 00:55:55",
+    "rebuilt_at": "2026-12-04 05:08:01",
     "config_sites": 9,
     "config_parses": 12,
     "auto": {
