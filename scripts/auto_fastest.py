@@ -8,7 +8,8 @@
   而且地址栏拉的是几十 KB 小文件，速度差异可忽略。真正的瓶颈是 1.7MB 的 jar。
 - 只切**配置内部 spider.jar 的通道**：改各 config 的 spider 字段 + CI 生成脚本的
   SELF_PROXY + 监控脚本的校验常量，让盒子每次拉到的配置里 jar 都走当前最优通道。
-- 不做单次决策：新通道必须【连续 STREAK 天快 ≥ GAIN%】才切换，避免抖动。
+- 不做单次决策：新通道必须在 3 天窗口内满足 STREAK 次快 ≥ GAIN% 才切换，避免抖动。
+  （2026-12-04 用户确认：门槛由连续 3 天调整为 3 天窗口满足 2 次即切换）
 - 首次运行只建立基线，不切换。
 - 每次测速/决策全程留痕 speed_state.json + speed_report.json，可追溯可回滚。
 - 只切「jar 通道前缀」，绝不改站点/解析器/直播内容，也不改地址栏；jar 的 md5 不动。
@@ -37,7 +38,7 @@ CHANNELS = {
 # weight 用于综合评分，jar 权重最高。
 PROBES = [("jar/spider.jar", 0.8), ("config_all.json", 0.2)]
 SAMPLES = 2
-STREAK = 3          # 连续 3 天推荐同一新通道才切换
+STREAK = 2          # 3 天内满足 2 次推荐同一新通道即切换（2026-12-04 用户确认）
 GAIN = 0.20         # 且需快 ≥20%
 STATE = "speed_state.json"
 REPORT = "speed_report.json"
@@ -183,17 +184,24 @@ def switch_channel(new):
 
 
 def git_push(msg):
+    """切换后推送留痕。国内网络下 git over HTTPS 默认 HTTP/2 常被重置，
+    强制 HTTP/1.1 + 有限重试（3 次）确保切换结果能真正落地到远端。"""
     env = dict(os.environ)
     cmds = [
         ["git", "add", "-A"],
         ["git", "commit", "-m", msg],
-        ["git", "push", "origin", "main"],
     ]
     for c in cmds:
         p = subprocess.run(c, capture_output=True, text=True, env=env)
         if p.returncode != 0:
             return False, f"{' '.join(c)}: {p.stderr.strip()[:200]}"
-    return True, "ok"
+    push = ["git", "-c", "http.version=HTTP/1.1", "push", "origin", "main"]
+    for attempt in range(3):
+        p = subprocess.run(push, capture_output=True, text=True, env=env)
+        if p.returncode == 0:
+            return True, f"ok（第 {attempt+1} 次推送成功）"
+        last = p.stderr.strip()[:200]
+    return False, f"{' '.join(push)}: {last}"
 
 
 def main():

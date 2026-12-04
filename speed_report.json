@@ -1,56 +1,69 @@
 {
-  "checked_at": "2026-12-04 13:22:28",
+  "checked_at": "2026-12-04 13:57:22",
   "scores": {
-    "ghfast": 3.62,
-    "gh-proxy": 16.949,
-    "raw": null
+    "ghfast": 5.43,
+    "gh-proxy": 16.582,
+    "raw": 16.313
   },
   "details": {
     "ghfast": {
       "jar/spider.jar": {
-        "median_s": 4.181,
+        "median_s": 6.348,
         "samples": [
-          2.448,
-          5.914
+          9.179,
+          3.518
         ],
         "weight": 0.8
       },
       "config_all.json": {
-        "median_s": 1.375,
+        "median_s": 1.755,
         "samples": [
-          1.793,
-          0.956
+          2.132,
+          1.378
         ],
         "weight": 0.2
       }
     },
     "gh-proxy": {
       "jar/spider.jar": {
-        "median_s": 20.006,
+        "median_s": 20.005,
         "samples": [
-          20.004,
-          20.007
+          20.008,
+          20.001
         ],
         "weight": 0.8
       },
       "config_all.json": {
-        "median_s": 4.721,
+        "median_s": 2.89,
         "samples": [
-          1.47,
-          7.972
+          3.488,
+          2.293
         ],
         "weight": 0.2
       }
     },
     "raw": {
-      "jar/spider.jar": "全部失败"
+      "jar/spider.jar": {
+        "median_s": 20.006,
+        "samples": [
+          20.006
+        ],
+        "weight": 0.8
+      },
+      "config_all.json": {
+        "median_s": 1.541,
+        "samples": [
+          1.541
+        ],
+        "weight": 0.2
+      }
     }
   },
   "current": "gh-proxy",
   "best": "ghfast",
-  "gain": 0.7864,
-  "streak": 2,
+  "gain": 0.6725,
+  "streak": 3,
   "candidate": "ghfast",
-  "decision": "观察中 → ghfast（第 2/3 天，暂不切）",
+  "decision": "切换 → ghfast（连续 3 天快 67.3%）",
   "dry_run": false
 }

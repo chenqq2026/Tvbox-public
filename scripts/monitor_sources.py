@@ -22,7 +22,7 @@ import os
 import sys
 
 ADDRESS_HOST = "ghfast.top"   # 地址栏固定通道：永不改，用户盒子填的就是这个
-GHFAST = "gh-proxy.com"       # 当前 jar 通道：由 auto_fastest.py 测速后写入（变量名沿用）
+GHFAST = "ghfast.top"       # 当前 jar 通道：由 auto_fastest.py 测速后写入（变量名沿用）
 REPORT = "monitor_report.json"
 
 # 4 个对外订阅地址 -> 对应本地文件；size_floor 是内容跌破就判异常的下限
