@@ -267,20 +267,25 @@ def main():
     if do_switch:
         changed = switch_channel(best)
         print(f"  已切换文件: {changed}")
-        okp, msg = git_push(f"perf(jar): 国内实测连续{STREAK}天最优 jar 通道切至 {best}（地址栏固定不变）")
-        print(f"  推送: {msg}")
-        if okp:
-            st["current"] = best
-            st["streak"] = 0
-            st["candidate"] = None
+        st["current"] = best
+        st["streak"] = 0
+        st["candidate"] = None
 
     st.setdefault("history", []).append({
         "date": now8(), "best": best, "gain": round(gain, 4),
         "decision": decision, "scores": scores,
     })
     st["history"] = st["history"][-30:]   # 保留最近 30 次
+    # 先落盘再推送：保证 commit 内 state 与已切换的配置一致。
+    # 原实现先 push 后 save_state，导致远端 state 停留在切换前，留痕不可查证。
     save_state(st)
     print(f"  留痕: {STATE} / {REPORT}")
+
+    if do_switch:
+        okp, msg = git_push(f"perf(jar): 国内实测连续{STREAK}天最优 jar 通道切至 {best}（地址栏固定不变）")
+        print(f"  推送: {msg}")
+        if not okp:
+            print("  警告: 推送失败，本地已切换但远端未同步，请手动重推")
 
 
 if __name__ == "__main__":
