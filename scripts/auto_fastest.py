@@ -10,6 +10,8 @@
   SELF_PROXY + 监控脚本的校验常量，让盒子每次拉到的配置里 jar 都走当前最优通道。
 - 不做单次决策：新通道必须在 3 天窗口内满足 STREAK 次快 ≥ GAIN% 才切换，避免抖动。
   （2026-12-04 用户确认：门槛由连续 3 天调整为 3 天窗口满足 2 次即切换）
+- 计数按【自然日】去重：同一天多次运行只计 1 次，杜绝"1 天 2 测"绕过防抖（A1）。
+- 测速区分【回源/缓存】：强制回源采样单独记录，不与缓存命中样本混算中位数（B）。
 - 首次运行只建立基线，不切换。
 - 每次测速/决策全程留痕 speed_state.json + speed_report.json，可追溯可回滚。
 - 只切「jar 通道前缀」，绝不改站点/解析器/直播内容，也不改地址栏；jar 的 md5 不动。
@@ -25,6 +27,7 @@ import ssl
 import statistics
 import subprocess
 import sys
+import time
 import urllib.request
 
 # ---- 通道定义（前缀，指向本仓库 raw）----
@@ -37,7 +40,7 @@ CHANNELS = {
 # 测速目标：jar 是真瓶颈（1.7MB），config_all 代表小文件。两者足以定通道。
 # weight 用于综合评分，jar 权重最高。
 PROBES = [("jar/spider.jar", 0.8), ("config_all.json", 0.2)]
-SAMPLES = 2
+SAMPLES = 4           # 缓存口径采样次数（A2：波动大，2→4 取中位数更稳）
 STREAK = 2          # 3 天内满足 2 次推荐同一新通道即切换（2026-12-04 用户确认）
 GAIN = 0.20         # 且需快 ≥20%
 STATE = "speed_state.json"
@@ -60,18 +63,25 @@ def measure(url, timeout=20, n=600000):
     return len(b)
 
 
-def time_one(url):
+def time_one(url, cache_bust=False):
     """用 curl 直连完整下载到临时文件计时——最贴近 TVBox 真实拉取行为。
 
     不用 urllib：一是本机 urllib 的 TLS/代理行为与 curl 不一致（实测 ghfast
     urllib 17s vs curl 2s），二是 -o /dev/null 在 Windows 下 curl 的 size 统计
     会变 0。必须写到真实临时文件。禁用代理避免二次中转扭曲通道快慢。
+
+    cache_bust=True：URL 末尾加随机 query，绕过代理/CDN 缓存强制回源，
+    用于测量「缓存失效后的真实拉取耗时」（B：回源/缓存分开记录）。
     """
     tmp = "_speed_tmp.bin"
+    target = url
+    if cache_bust:
+        sep = "&" if "?" in target else "?"
+        target = f"{target}{sep}_cb={int(time.time() * 1000)}_{os.getpid()}"
     try:
         p = subprocess.run(
             ["curl", "-sL", "--noproxy", "*", "-m", "20",
-             "-o", tmp, "-w", "%{http_code} %{time_total} %{size_download}", url],
+             "-o", tmp, "-w", "%{http_code} %{time_total} %{size_download}", target],
             capture_output=True, text=True, timeout=25)
         parts = p.stdout.split()
         if len(parts) == 3 and parts[0] == "200" and int(parts[2]) > 1000:
@@ -88,19 +98,31 @@ def time_one(url):
 
 
 def channel_score(ch):
-    """返回该通道的综合耗时(秒, 越低越好)与各 target 明细"""
+    """返回该通道的综合耗时(秒, 越低越好)与各 target 明细。
+
+    B：缓存口径与回源口径分开记录，不混算中位数。
+      - cache: 常规请求（可能命中代理/CDN 缓存），贴近盒子日常拉取。
+      - origin: 强制回源请求（随机 query 绕缓存），反映缓存失效时的真实回源能力。
+    综合评分仍以 cache 口径为准（盒子绝大多数时间命中缓存），origin 单列留痕供诊断。
+    """
     base = CHANNELS[ch]
     total = 0.0
     detail = {}
     for path, w in PROBES:
-        # raw 通道只测 1 次（一直最慢，仅作基线对照，不值得多次采样拖时间）
+        # raw 通道缓存口径只测 1 次（一直最慢，仅作基线对照，不值得多次采样拖时间）
         n = 1 if ch == "raw" else SAMPLES
         ts = [t for _ in range(n) if (t := time_one(base + path)) is not None]
+        # 回源口径：所有通道各测 1 次强制回源
+        origin = time_one(base + path, cache_bust=True)
         if not ts:
             return None, {path: "全部失败"}
         med = statistics.median(ts)
-        detail[path] = {"median_s": round(med, 3), "samples": [round(x, 3) for x in ts],
-                        "weight": w}
+        detail[path] = {
+            "cache_median_s": round(med, 3),
+            "cache_samples": [round(x, 3) for x in ts],
+            "origin_s": round(origin, 3) if origin is not None else None,
+            "weight": w,
+        }
         total += med * w
     return round(total, 3), detail
 
@@ -110,11 +132,35 @@ def now8():
             + dt.timedelta(hours=8)).strftime("%Y-%m-%d %H:%M:%S")
 
 
+def today8():
+    return now8()[:10]   # 北京时间自然日 YYYY-MM-DD
+
+
+def streak_days(st, today):
+    """A1：按自然日去重的达标日期列表，只保留最近 3 个自然日窗口内。
+
+    同一天多次运行只算 1 天——杜绝"1 天 2 测"凑够 STREAK 绕过防抖。
+    """
+    seen = set()
+    out = []
+    for d in st.get("streak_days", []):
+        if d not in seen:
+            seen.add(d)
+            out.append(d)
+    if today not in seen:
+        out.append(today)
+    # 3 天窗口：today / today-1 / today-2
+    t = dt.datetime.strptime(today, "%Y-%m-%d")
+    window = {(t - dt.timedelta(days=i)).strftime("%Y-%m-%d") for i in range(3)}
+    return [d for d in out if d in window]
+
+
 def load_state():
     try:
         return json.load(open(STATE, encoding="utf-8"))
     except Exception:
-        return {"current": "ghfast", "streak": 0, "candidate": None, "history": []}
+        return {"current": "ghfast", "streak": 0, "candidate": None,
+                "streak_days": [], "history": []}
 
 
 def save_state(s):
@@ -187,8 +233,15 @@ def git_push(msg):
     """切换后推送留痕。国内网络下 git over HTTPS 默认 HTTP/2 常被重置，
     强制 HTTP/1.1 + 有限重试（3 次）确保切换结果能真正落地到远端。"""
     env = dict(os.environ)
+    # 只 add 切换相关的确定性文件，不用 git add -A——
+    # 否则会把 .workbuddy/memory/ 里的工作日志（含敏感策略）推到公开仓库。
+    tracked = [
+        "speed_report.json", "speed_state.json", "scripts/auto_fastest.py",
+        "config_all.json", "config_lite.json", "spare_juhe.json", "pruned_config.json",
+        "scripts/update_daily.py", "scripts/prune_sites.py", "scripts/monitor_sources.py",
+    ]
     cmds = [
-        ["git", "add", "-A"],
+        ["git", "add", "--"] + tracked,
         ["git", "commit", "-m", msg],
     ]
     for c in cmds:
@@ -232,25 +285,28 @@ def main():
 
     print(f"\n  当前通道={STATE_CURRENT} 最快通道={best} 提升={gain*100:.1f}%")
 
-    # 防抖决策
+    # 防抖决策（A1：按自然日去重，同一天多次运行只计 1 天）
+    today = today8()
     if best == STATE_CURRENT:
         st["streak"] = 0
         st["candidate"] = None
+        st["streak_days"] = []
         decision = "保持（最快即当前）"
     elif gain < GAIN:
         st["streak"] = 0
         st["candidate"] = None
+        st["streak_days"] = []
         decision = f"保持（提升 {gain*100:.1f}% < {GAIN*100:.0f}% 门槛）"
     else:
-        if st.get("candidate") == best:
-            st["streak"] = st.get("streak", 0) + 1
-        else:
-            st["streak"] = 1
+        if st.get("candidate") != best:
+            st["streak_days"] = []       # 候选变了，重新计数
             st["candidate"] = best
+        st["streak_days"] = streak_days(st, today)
+        st["streak"] = len(st["streak_days"])
         if st["streak"] >= STREAK:
-            decision = f"切换 → {best}（连续 {st['streak']} 天快 {gain*100:.1f}%）"
+            decision = f"切换 → {best}（{STREAK}天窗口内 {st['streak']} 个自然日快 {gain*100:.1f}%）"
         else:
-            decision = f"观察中 → {best}（第 {st['streak']}/{STREAK} 天，暂不切）"
+            decision = f"观察中 → {best}（第 {st['streak']}/{STREAK} 个自然日，暂不切）"
 
     print(f"  决策: {decision}" + ("  [DRY-RUN]" if dry else ""))
 
@@ -258,6 +314,7 @@ def main():
         "checked_at": now8(), "scores": scores, "details": details,
         "current": STATE_CURRENT, "best": best, "gain": round(gain, 4),
         "streak": st.get("streak", 0), "candidate": st.get("candidate"),
+        "streak_days": st.get("streak_days", []),
         "decision": decision, "dry_run": dry,
     }
     json.dump(report, open(REPORT, "w", encoding="utf-8", newline="\n"),
@@ -270,10 +327,12 @@ def main():
         st["current"] = best
         st["streak"] = 0
         st["candidate"] = None
+        st["streak_days"] = []
 
     st.setdefault("history", []).append({
         "date": now8(), "best": best, "gain": round(gain, 4),
         "decision": decision, "scores": scores,
+        "streak_days": st.get("streak_days", []),
     })
     st["history"] = st["history"][-30:]   # 保留最近 30 次
     # 先落盘再推送：保证 commit 内 state 与已切换的配置一致。
@@ -282,7 +341,7 @@ def main():
     print(f"  留痕: {STATE} / {REPORT}")
 
     if do_switch:
-        okp, msg = git_push(f"perf(jar): 国内实测连续{STREAK}天最优 jar 通道切至 {best}（地址栏固定不变）")
+        okp, msg = git_push(f"perf(jar): 国内实测{STREAK}天窗口最优 jar 通道切至 {best}（地址栏固定不变）")
         print(f"  推送: {msg}")
         if not okp:
             print("  警告: 推送失败，本地已切换但远端未同步，请手动重推")

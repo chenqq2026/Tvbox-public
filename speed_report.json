@@ -1,69 +1,69 @@
 {
-  "checked_at": "2026-12-04 13:57:22",
+  "checked_at": "2026-12-04 14:24:24",
   "scores": {
-    "ghfast": 5.43,
-    "gh-proxy": 16.582,
-    "raw": 16.313
+    "ghfast": 4.938,
+    "gh-proxy": 16.378,
+    "raw": null
   },
   "details": {
     "ghfast": {
       "jar/spider.jar": {
-        "median_s": 6.348,
-        "samples": [
-          9.179,
-          3.518
+        "cache_median_s": 5.776,
+        "cache_samples": [
+          6.311,
+          7.197,
+          1.991,
+          5.241
         ],
+        "origin_s": 2.061,
         "weight": 0.8
       },
       "config_all.json": {
-        "median_s": 1.755,
-        "samples": [
-          2.132,
-          1.378
+        "cache_median_s": 1.584,
+        "cache_samples": [
+          1.737,
+          1.432,
+          2.016,
+          1.212
         ],
+        "origin_s": 1.128,
         "weight": 0.2
       }
     },
     "gh-proxy": {
       "jar/spider.jar": {
-        "median_s": 20.005,
-        "samples": [
-          20.008,
-          20.001
+        "cache_median_s": 20.006,
+        "cache_samples": [
+          20.011,
+          9.899,
+          20.002,
+          20.018
         ],
+        "origin_s": 20.003,
         "weight": 0.8
       },
       "config_all.json": {
-        "median_s": 2.89,
-        "samples": [
-          3.488,
-          2.293
+        "cache_median_s": 1.862,
+        "cache_samples": [
+          1.938,
+          1.724,
+          1.786,
+          2.309
         ],
+        "origin_s": 1.683,
         "weight": 0.2
       }
     },
     "raw": {
-      "jar/spider.jar": {
-        "median_s": 20.006,
-        "samples": [
-          20.006
-        ],
-        "weight": 0.8
-      },
-      "config_all.json": {
-        "median_s": 1.541,
-        "samples": [
-          1.541
-        ],
-        "weight": 0.2
-      }
+      "jar/spider.jar": "全部失败"
     }
   },
-  "current": "gh-proxy",
+  "current": "ghfast",
   "best": "ghfast",
-  "gain": 0.6725,
-  "streak": 3,
-  "candidate": "ghfast",
-  "decision": "切换 → ghfast（连续 3 天快 67.3%）",
-  "dry_run": false
+  "gain": 0.0,
+  "streak": 0,
+  "candidate": null,
+  "streak_days": [],
+  "decision": "保持（最快即当前）",
+  "dry_run": true
 }
