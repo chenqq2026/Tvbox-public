@@ -1,38 +1,36 @@
 {
-  "updated": "2026-12-04 05:07:35",
+  "updated": "2026-12-04 18:48:12",
   "jar": {
-    "md5": "bfdac9a726aa47271524507d0e62b8e7",
-    "size_mb": 1.63,
+    "md5": "251011b6457462fd9b709bbb6d143140",
+    "size_mb": 1.7,
     "declared_match": true,
     "changed": true
   },
   "sites": {
-    "total": 171,
-    "cms": 21,
+    "total": 172,
+    "cms": 22,
     "spider": 149,
-    "cms_dead_today": [
-      "🐯虎牙采集·ok线路1"
-    ]
+    "cms_dead_today": []
   },
   "parses": {
     "total": 30,
-    "alive": 16,
+    "alive": 17,
     "tested": 29
   },
   "live": {
-    "lines": 508,
-    "computed_lines": 508,
+    "lines": 507,
+    "computed_lines": 507,
     "stale": false,
-    "channels": 350,
-    "measured_now": 199,
-    "inherited_kbps": 9,
-    "carry_alive": 5,
-    "carry_gone": 187,
-    "carry_kept": 180,
+    "channels": 349,
+    "measured_now": 196,
+    "inherited_kbps": 37,
+    "carry_alive": 10,
+    "carry_gone": 158,
+    "carry_kept": 156,
     "carry_expired": 0,
-    "median_kbps": 1616,
-    "p10_kbps": 459,
-    "slow_tagged": 45
+    "median_kbps": 1461,
+    "p10_kbps": 442,
+    "slow_tagged": 46
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -56,42 +54,42 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-04 05:08:01",
+    "probed_at": "2026-12-04 18:48:35",
     "evidence_age_days": 0.0,
     "passed": true,
-    "probe_sites": 17,
-    "keep_sites": 9,
+    "probe_sites": 18,
+    "keep_sites": 10,
     "keep_parses": 12,
     "zero_hit_sites": [
+      "🐉┃索尼┃高清·ok线路1",
       "影视 • 天涯",
       "影视 • 卧龙资源[直连]",
-      "🐉┃索尼┃高清·ok线路1",
       "影视 • 金蝉",
       "影视 • 小绵阳"
     ],
     "keyword_stations": {
-      "流浪地球": 9,
-      "狂飙": 9,
-      "三体": 9,
-      "庆余年": 9,
-      "繁花": 9,
-      "哪吒": 9,
-      "封神": 9,
-      "长安十二时辰": 8
+      "流浪地球": 10,
+      "狂飙": 10,
+      "三体": 10,
+      "庆余年": 10,
+      "繁花": 10,
+      "哪吒": 10,
+      "封神": 10,
+      "长安十二时辰": 9
     },
     "holdout_stations": {
-      "甄嬛传": 8,
-      "斗罗大陆": 9,
-      "周处除三害": 9,
-      "隐秘的角落": 8,
-      "满江红": 9,
-      "奥本海默": 9,
-      "鱿鱼游戏": 9,
-      "山海情": 9
+      "甄嬛传": 9,
+      "斗罗大陆": 10,
+      "周处除三害": 10,
+      "隐秘的角落": 9,
+      "满江红": 10,
+      "奥本海默": 10,
+      "鱿鱼游戏": 10,
+      "山海情": 10
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-04 05:08:01",
-    "config_sites": 9,
+    "rebuilt_at": "2026-12-04 18:48:35",
+    "config_sites": 10,
     "config_parses": 12,
     "auto": {
       "source": "ci-auto（GitHub Actions 海外机房）",
@@ -99,8 +97,8 @@
       "local_fresh": false,
       "locked_out": 8,
       "ci_extra_keep_blocked": 3,
-      "events_today": 0,
-      "keep_sites": 9,
+      "events_today": 1,
+      "keep_sites": 10,
       "keep_parses": 12
     }
   }
