@@ -1,7 +1,7 @@
 {
   "current": "gh-proxy",
-  "streak": 0,
-  "candidate": null,
+  "streak": 1,
+  "candidate": "ghfast",
   "history": [
     {
       "date": "2026-11-20 17:27:17",
@@ -122,6 +122,17 @@
         "ghfast": 4.746,
         "gh-proxy": 0.968,
         "raw": null
+      }
+    },
+    {
+      "date": "2026-12-04 12:02:41",
+      "best": "ghfast",
+      "gain": 0.669,
+      "decision": "观察中 → ghfast（第 1/3 天，暂不切）",
+      "scores": {
+        "ghfast": 3.393,
+        "gh-proxy": 10.252,
+        "raw": 8.804
       }
     }
   ]
