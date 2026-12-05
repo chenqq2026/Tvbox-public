@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04 18:48:12",
+  "updated": "2026-12-05 11:03:22",
   "jar": {
     "md5": "251011b6457462fd9b709bbb6d143140",
     "size_mb": 1.7,
     "declared_match": true,
-    "changed": true
+    "changed": false
   },
   "sites": {
     "total": 172,
@@ -18,19 +18,19 @@
     "tested": 29
   },
   "live": {
-    "lines": 507,
-    "computed_lines": 507,
+    "lines": 508,
+    "computed_lines": 508,
     "stale": false,
-    "channels": 349,
-    "measured_now": 196,
-    "inherited_kbps": 37,
-    "carry_alive": 10,
-    "carry_gone": 158,
-    "carry_kept": 156,
+    "channels": 350,
+    "measured_now": 223,
+    "inherited_kbps": 8,
+    "carry_alive": 8,
+    "carry_gone": 164,
+    "carry_kept": 158,
     "carry_expired": 0,
-    "median_kbps": 1461,
-    "p10_kbps": 442,
-    "slow_tagged": 46
+    "median_kbps": 1237,
+    "p10_kbps": 358,
+    "slow_tagged": 53
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -54,15 +54,15 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-04 18:48:35",
+    "probed_at": "2026-12-05 11:03:48",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 18,
     "keep_sites": 10,
     "keep_parses": 12,
     "zero_hit_sites": [
-      "🐉┃索尼┃高清·ok线路1",
       "影视 • 天涯",
+      "🐉┃索尼┃高清·ok线路1",
       "影视 • 卧龙资源[直连]",
       "影视 • 金蝉",
       "影视 • 小绵阳"
@@ -88,7 +88,7 @@
       "山海情": 10
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-04 18:48:35",
+    "rebuilt_at": "2026-12-05 11:03:48",
     "config_sites": 10,
     "config_parses": 12,
     "auto": {
@@ -97,7 +97,7 @@
       "local_fresh": false,
       "locked_out": 8,
       "ci_extra_keep_blocked": 3,
-      "events_today": 1,
+      "events_today": 0,
       "keep_sites": 10,
       "keep_parses": 12
     }
