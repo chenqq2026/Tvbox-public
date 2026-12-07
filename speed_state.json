@@ -168,6 +168,18 @@
         "raw": null
       },
       "streak_days": []
+    },
+    {
+      "date": "2026-12-07 13:59:50",
+      "best": "ghfast",
+      "gain": 0.0,
+      "decision": "保持（最快即当前）",
+      "scores": {
+        "ghfast": 3.832,
+        "gh-proxy": 8.096,
+        "raw": 10.303
+      },
+      "streak_days": []
     }
   ],
   "streak_days": []

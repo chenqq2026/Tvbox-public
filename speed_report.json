@@ -1,61 +1,76 @@
 {
-  "checked_at": "2026-12-04 14:24:24",
+  "checked_at": "2026-12-07 13:59:50",
   "scores": {
-    "ghfast": 4.938,
-    "gh-proxy": 16.378,
-    "raw": null
+    "ghfast": 3.832,
+    "gh-proxy": 8.096,
+    "raw": 10.303
   },
   "details": {
     "ghfast": {
       "jar/spider.jar": {
-        "cache_median_s": 5.776,
+        "cache_median_s": 4.424,
         "cache_samples": [
-          6.311,
-          7.197,
-          1.991,
-          5.241
+          2.421,
+          6.428,
+          2.105,
+          20.014
         ],
-        "origin_s": 2.061,
+        "origin_s": 6.826,
         "weight": 0.8
       },
       "config_all.json": {
-        "cache_median_s": 1.584,
+        "cache_median_s": 1.465,
         "cache_samples": [
-          1.737,
-          1.432,
-          2.016,
-          1.212
+          2.197,
+          0.887,
+          0.957,
+          1.972
         ],
-        "origin_s": 1.128,
+        "origin_s": 1.197,
         "weight": 0.2
       }
     },
     "gh-proxy": {
       "jar/spider.jar": {
-        "cache_median_s": 20.006,
+        "cache_median_s": 9.662,
         "cache_samples": [
-          20.011,
-          9.899,
-          20.002,
-          20.018
+          13.117,
+          2.58,
+          10.36,
+          8.964
         ],
-        "origin_s": 20.003,
+        "origin_s": 11.83,
         "weight": 0.8
       },
       "config_all.json": {
-        "cache_median_s": 1.862,
+        "cache_median_s": 1.83,
         "cache_samples": [
-          1.938,
-          1.724,
-          1.786,
-          2.309
+          1.112,
+          5.035,
+          1.85,
+          1.81
         ],
-        "origin_s": 1.683,
+        "origin_s": 1.86,
         "weight": 0.2
       }
     },
     "raw": {
-      "jar/spider.jar": "全部失败"
+      "jar/spider.jar": {
+        "cache_median_s": 12.288,
+        "cache_samples": [
+          12.288
+        ],
+        "origin_s": 20.001,
+        "weight": 0.8
+      },
+      "config_all.json": {
+        "cache_median_s": 2.365,
+        "cache_samples": [
+          2.365
+        ],
+        "origin_s": 1.566,
+        "weight": 0.2
+      }
     }
   },
   "current": "ghfast",
@@ -65,5 +80,5 @@
   "candidate": null,
   "streak_days": [],
   "decision": "保持（最快即当前）",
-  "dry_run": true
+  "dry_run": false
 }
