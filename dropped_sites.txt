@@ -1,6 +1,5 @@
 NXDOMAIN	drpy_js_曲奇影视[V2]	影视 | 曲奇影视[V2]	1234567.weixiaolove.cn
 NXDOMAIN	drpy_js_188影视	影视 | 188影视[js]	188kan.com
-NXDOMAIN	drpy_js_4K电影网	影视 | 4K电影网[js]	4kdyw.qsclub.cn
 NXDOMAIN	drpy_js_7喜影院	影视 | 7喜影院[js]	7xi.tv
 NXDOMAIN	drpy_js_AGE动漫	动漫 | AGE动漫[js]	api.agemys.org
 NXDOMAIN	追剧	弹幕 | 追剧[jar]	app.kzjtv.com$$$null$$$1
@@ -20,7 +19,6 @@ NXDOMAIN	drpy_js_腾云驾雾	官源 | 腾讯[js]	v.%71%71.com
 NXDOMAIN	drpy_js_咕噜[V2]	影视 | 咕噜[V2]	w.996w.top
 NXDOMAIN	drpy_js_优酷	官源 | 优酷[js]	www.%79%6f%75%6b%75.com
 NXDOMAIN	drpy_js_310直播	体育 | 310直播[js]	www.310.tv
-NXDOMAIN	drpy_js_4KHDR	磁力 | 4KHDR[js]	www.4khdr.cn
 NXDOMAIN	drpy_js_新视觉影视	影视 | 新视觉影视[js]	www.6080dy4.com
 NXDOMAIN	drpy_js_97tvs	影视 | 97tvs[js]	www.97tvs.com
 NXDOMAIN	drpy_js_369影视	影视 | 369影视[js]	www.cs1369.com
