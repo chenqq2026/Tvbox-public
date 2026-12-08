@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-07 10:41:37",
+  "updated": "2026-12-08 15:15:03",
   "jar": {
     "md5": "eed94600331e52c853b7d62f621967c8",
     "size_mb": 1.7,
     "declared_match": true,
-    "changed": true
+    "changed": false
   },
   "sites": {
-    "total": 170,
+    "total": 169,
     "cms": 22,
-    "spider": 147,
+    "spider": 146,
     "cms_dead_today": []
   },
   "parses": {
@@ -18,24 +18,24 @@
     "tested": 29
   },
   "live": {
-    "lines": 508,
-    "computed_lines": 508,
+    "lines": 507,
+    "computed_lines": 507,
     "stale": false,
-    "channels": 349,
-    "measured_now": 225,
-    "inherited_kbps": 9,
-    "carry_alive": 6,
-    "carry_gone": 159,
-    "carry_kept": 154,
+    "channels": 347,
+    "measured_now": 194,
+    "inherited_kbps": 43,
+    "carry_alive": 4,
+    "carry_gone": 154,
+    "carry_kept": 149,
     "carry_expired": 0,
-    "median_kbps": 1545,
-    "p10_kbps": 442,
-    "slow_tagged": 47
+    "median_kbps": 1458,
+    "p10_kbps": 464,
+    "slow_tagged": 43
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
     "ok": true,
-    "sites": 552,
+    "sites": 551,
     "lives": 17,
     "jar_mirrored": true,
     "jar_reused": false
@@ -54,7 +54,7 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-07 10:41:58",
+    "probed_at": "2026-12-08 15:15:24",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 18,
@@ -70,7 +70,7 @@
     "keyword_stations": {
       "流浪地球": 10,
       "狂飙": 10,
-      "三体": 10,
+      "三体": 9,
       "庆余年": 10,
       "繁花": 10,
       "哪吒": 10,
@@ -88,7 +88,7 @@
       "山海情": 10
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-07 10:41:58",
+    "rebuilt_at": "2026-12-08 15:15:24",
     "config_sites": 10,
     "config_parses": 12,
     "auto": {

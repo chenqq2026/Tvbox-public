@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07 10:41:58",
+  "checked_at": "2026-12-08 15:15:24",
   "scope": "产物完整性 + 通道固化（CI 不做测速/不切通道）",
   "targets": [
     {
@@ -7,7 +7,7 @@
       "file": "config_all.json",
       "field": "sites",
       "ok": true,
-      "count": 170
+      "count": 169
     },
     {
       "name": "精简 config_lite",
@@ -21,21 +21,21 @@
       "file": "spare_juhe.json",
       "field": "sites",
       "ok": true,
-      "count": 552
+      "count": 551
     },
     {
       "name": "剔站 pruned",
       "file": "pruned_config.json",
       "field": "sites",
       "ok": true,
-      "count": 255
+      "count": 258
     },
     {
       "name": "直播 live_verified",
       "file": "live_verified.m3u",
       "field": "lines",
       "ok": true,
-      "count": 508
+      "count": 507
     },
     {
       "name": "多仓壳 config",
