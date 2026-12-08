@@ -1,84 +1,86 @@
 {
-  "checked_at": "2026-12-07 13:59:50",
+  "checked_at": "2026-12-08 12:05:00",
   "scores": {
-    "ghfast": 3.832,
-    "gh-proxy": 8.096,
-    "raw": 10.303
+    "ghfast": 3.056,
+    "gh-proxy": 0.783,
+    "raw": 20.008
   },
   "details": {
     "ghfast": {
       "jar/spider.jar": {
-        "cache_median_s": 4.424,
+        "cache_median_s": 3.567,
         "cache_samples": [
-          2.421,
-          6.428,
-          2.105,
-          20.014
+          5.099,
+          1.916,
+          2.035,
+          6.47
         ],
-        "origin_s": 6.826,
+        "origin_s": 7.953,
         "weight": 0.8
       },
       "config_all.json": {
-        "cache_median_s": 1.465,
+        "cache_median_s": 1.011,
         "cache_samples": [
-          2.197,
-          0.887,
-          0.957,
-          1.972
+          1.12,
+          0.97,
+          1.031,
+          0.992
         ],
-        "origin_s": 1.197,
+        "origin_s": 1.221,
         "weight": 0.2
       }
     },
     "gh-proxy": {
       "jar/spider.jar": {
-        "cache_median_s": 9.662,
+        "cache_median_s": 0.878,
         "cache_samples": [
-          13.117,
-          2.58,
-          10.36,
-          8.964
+          1.085,
+          0.853,
+          0.804,
+          0.903
         ],
-        "origin_s": 11.83,
+        "origin_s": 0.82,
         "weight": 0.8
       },
       "config_all.json": {
-        "cache_median_s": 1.83,
+        "cache_median_s": 0.404,
         "cache_samples": [
-          1.112,
-          5.035,
-          1.85,
-          1.81
+          0.692,
+          0.437,
+          0.372,
+          0.363
         ],
-        "origin_s": 1.86,
+        "origin_s": 0.375,
         "weight": 0.2
       }
     },
     "raw": {
       "jar/spider.jar": {
-        "cache_median_s": 12.288,
+        "cache_median_s": 20.013,
         "cache_samples": [
-          12.288
+          20.013
         ],
-        "origin_s": 20.001,
+        "origin_s": null,
         "weight": 0.8
       },
       "config_all.json": {
-        "cache_median_s": 2.365,
+        "cache_median_s": 19.989,
         "cache_samples": [
-          2.365
+          19.989
         ],
-        "origin_s": 1.566,
+        "origin_s": 20.008,
         "weight": 0.2
       }
     }
   },
   "current": "ghfast",
-  "best": "ghfast",
-  "gain": 0.0,
-  "streak": 0,
-  "candidate": null,
-  "streak_days": [],
-  "decision": "保持（最快即当前）",
+  "best": "gh-proxy",
+  "gain": 0.7438,
+  "streak": 1,
+  "candidate": "gh-proxy",
+  "streak_days": [
+    "2026-12-08"
+  ],
+  "decision": "观察中 → gh-proxy（第 1/2 个自然日，暂不切）",
   "dry_run": false
 }
