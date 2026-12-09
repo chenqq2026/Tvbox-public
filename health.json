@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-08 15:15:03",
+  "updated": "2026-12-09 13:50:39",
   "jar": {
-    "md5": "eed94600331e52c853b7d62f621967c8",
+    "md5": "32b8a984bb4b303504fcf552c76fbbfc",
     "size_mb": 1.7,
     "declared_match": true,
-    "changed": false
+    "changed": true
   },
   "sites": {
     "total": 169,
-    "cms": 22,
-    "spider": 146,
+    "cms": 23,
+    "spider": 145,
     "cms_dead_today": []
   },
   "parses": {
     "total": 30,
-    "alive": 17,
+    "alive": 16,
     "tested": 29
   },
   "live": {
     "lines": 507,
     "computed_lines": 507,
     "stale": false,
-    "channels": 347,
-    "measured_now": 194,
-    "inherited_kbps": 43,
-    "carry_alive": 4,
-    "carry_gone": 154,
-    "carry_kept": 149,
+    "channels": 348,
+    "measured_now": 203,
+    "inherited_kbps": 30,
+    "carry_alive": 3,
+    "carry_gone": 157,
+    "carry_kept": 154,
     "carry_expired": 0,
-    "median_kbps": 1458,
-    "p10_kbps": 464,
-    "slow_tagged": 43
+    "median_kbps": 1324,
+    "p10_kbps": 428,
+    "slow_tagged": 51
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -54,10 +54,10 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-08 15:15:24",
+    "probed_at": "2026-12-09 13:51:03",
     "evidence_age_days": 0.0,
     "passed": true,
-    "probe_sites": 18,
+    "probe_sites": 19,
     "keep_sites": 10,
     "keep_parses": 12,
     "zero_hit_sites": [
@@ -70,10 +70,10 @@
     "keyword_stations": {
       "流浪地球": 10,
       "狂飙": 10,
-      "三体": 9,
+      "三体": 10,
       "庆余年": 10,
       "繁花": 10,
-      "哪吒": 10,
+      "哪吒": 9,
       "封神": 10,
       "长安十二时辰": 9
     },
@@ -81,14 +81,14 @@
       "甄嬛传": 9,
       "斗罗大陆": 10,
       "周处除三害": 10,
-      "隐秘的角落": 9,
+      "隐秘的角落": 8,
       "满江红": 10,
       "奥本海默": 10,
       "鱿鱼游戏": 10,
       "山海情": 10
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-08 15:15:24",
+    "rebuilt_at": "2026-12-09 13:51:03",
     "config_sites": 10,
     "config_parses": 12,
     "auto": {

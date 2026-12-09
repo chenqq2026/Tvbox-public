@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08 15:15:24",
+  "checked_at": "2026-12-09 13:51:03",
   "scope": "产物完整性 + 通道固化（CI 不做测速/不切通道）",
   "targets": [
     {
@@ -56,28 +56,28 @@
     {
       "file": "config_all.json",
       "kind": "jar",
-      "expect": "ghfast.top",
+      "expect": "gh-proxy.com",
       "urls": 1,
       "off_channel": 0
     },
     {
       "file": "config_lite.json",
       "kind": "jar",
-      "expect": "ghfast.top",
+      "expect": "gh-proxy.com",
       "urls": 1,
       "off_channel": 0
     },
     {
       "file": "spare_juhe.json",
       "kind": "jar",
-      "expect": "ghfast.top",
+      "expect": "gh-proxy.com",
       "urls": 1,
       "off_channel": 0
     },
     {
       "file": "pruned_config.json",
       "kind": "jar",
-      "expect": "ghfast.top",
+      "expect": "gh-proxy.com",
       "urls": 1,
       "off_channel": 0
     }
