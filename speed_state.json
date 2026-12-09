@@ -1,7 +1,7 @@
 {
-  "current": "ghfast",
-  "streak": 1,
-  "candidate": "gh-proxy",
+  "current": "gh-proxy",
+  "streak": 0,
+  "candidate": null,
   "history": [
     {
       "date": "2026-11-20 17:27:17",
@@ -194,9 +194,19 @@
       "streak_days": [
         "2026-12-08"
       ]
+    },
+    {
+      "date": "2026-12-09 12:04:49",
+      "best": "gh-proxy",
+      "gain": 0.7552,
+      "decision": "切换 → gh-proxy（2天窗口内 2 个自然日快 75.5%）",
+      "scores": {
+        "ghfast": 4.061,
+        "gh-proxy": 0.994,
+        "raw": null
+      },
+      "streak_days": []
     }
   ],
-  "streak_days": [
-    "2026-12-08"
-  ]
+  "streak_days": []
 }

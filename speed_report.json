@@ -1,86 +1,72 @@
 {
-  "checked_at": "2026-12-08 12:05:00",
+  "checked_at": "2026-12-09 12:04:49",
   "scores": {
-    "ghfast": 3.056,
-    "gh-proxy": 0.783,
-    "raw": 20.008
+    "ghfast": 4.061,
+    "gh-proxy": 0.994,
+    "raw": null
   },
   "details": {
     "ghfast": {
       "jar/spider.jar": {
-        "cache_median_s": 3.567,
+        "cache_median_s": 4.815,
         "cache_samples": [
-          5.099,
-          1.916,
-          2.035,
-          6.47
+          2.207,
+          7.423,
+          20.003,
+          1.878
         ],
-        "origin_s": 7.953,
+        "origin_s": 6.666,
         "weight": 0.8
       },
       "config_all.json": {
-        "cache_median_s": 1.011,
+        "cache_median_s": 1.046,
         "cache_samples": [
-          1.12,
-          0.97,
-          1.031,
-          0.992
+          1.186,
+          0.963,
+          1.07,
+          1.021
         ],
-        "origin_s": 1.221,
+        "origin_s": 1.135,
         "weight": 0.2
       }
     },
     "gh-proxy": {
       "jar/spider.jar": {
-        "cache_median_s": 0.878,
+        "cache_median_s": 1.071,
         "cache_samples": [
-          1.085,
-          0.853,
-          0.804,
-          0.903
+          1.343,
+          0.796,
+          0.803,
+          1.34
         ],
-        "origin_s": 0.82,
+        "origin_s": 1.462,
         "weight": 0.8
       },
       "config_all.json": {
-        "cache_median_s": 0.404,
+        "cache_median_s": 0.685,
         "cache_samples": [
-          0.692,
-          0.437,
+          0.938,
+          0.706,
           0.372,
-          0.363
+          0.664
         ],
-        "origin_s": 0.375,
+        "origin_s": 0.38,
         "weight": 0.2
       }
     },
     "raw": {
-      "jar/spider.jar": {
-        "cache_median_s": 20.013,
-        "cache_samples": [
-          20.013
-        ],
-        "origin_s": null,
-        "weight": 0.8
-      },
-      "config_all.json": {
-        "cache_median_s": 19.989,
-        "cache_samples": [
-          19.989
-        ],
-        "origin_s": 20.008,
-        "weight": 0.2
-      }
+      "jar/spider.jar": "全部失败"
     }
   },
   "current": "ghfast",
   "best": "gh-proxy",
-  "gain": 0.7438,
-  "streak": 1,
+  "gain": 0.7552,
+  "streak": 2,
   "candidate": "gh-proxy",
   "streak_days": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
-  "decision": "观察中 → gh-proxy（第 1/2 个自然日，暂不切）",
+  "decision": "切换 → gh-proxy（2天窗口内 2 个自然日快 75.5%）",
   "dry_run": false
 }
