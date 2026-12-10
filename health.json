@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-09 13:50:39",
+  "updated": "2026-12-10 17:40:05",
   "jar": {
     "md5": "32b8a984bb4b303504fcf552c76fbbfc",
     "size_mb": 1.7,
     "declared_match": true,
-    "changed": true
+    "changed": false
   },
   "sites": {
-    "total": 169,
+    "total": 159,
     "cms": 23,
-    "spider": 145,
+    "spider": 135,
     "cms_dead_today": []
   },
   "parses": {
     "total": 30,
-    "alive": 16,
+    "alive": 17,
     "tested": 29
   },
   "live": {
     "lines": 507,
     "computed_lines": 507,
     "stale": false,
-    "channels": 348,
-    "measured_now": 203,
-    "inherited_kbps": 30,
-    "carry_alive": 3,
-    "carry_gone": 157,
-    "carry_kept": 154,
+    "channels": 350,
+    "measured_now": 197,
+    "inherited_kbps": 35,
+    "carry_alive": 4,
+    "carry_gone": 161,
+    "carry_kept": 157,
     "carry_expired": 0,
-    "median_kbps": 1324,
-    "p10_kbps": 428,
-    "slow_tagged": 51
+    "median_kbps": 1280,
+    "p10_kbps": 395,
+    "slow_tagged": 53
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -54,11 +54,11 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-09 13:51:03",
+    "probed_at": "2026-12-10 17:40:30",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 19,
-    "keep_sites": 10,
+    "keep_sites": 11,
     "keep_parses": 12,
     "zero_hit_sites": [
       "影视 • 天涯",
@@ -68,28 +68,28 @@
       "影视 • 小绵阳"
     ],
     "keyword_stations": {
-      "流浪地球": 10,
-      "狂飙": 10,
-      "三体": 10,
-      "庆余年": 10,
-      "繁花": 10,
-      "哪吒": 9,
+      "流浪地球": 11,
+      "狂飙": 11,
+      "三体": 11,
+      "庆余年": 11,
+      "繁花": 11,
+      "哪吒": 11,
       "封神": 10,
       "长安十二时辰": 9
     },
     "holdout_stations": {
-      "甄嬛传": 9,
+      "甄嬛传": 10,
       "斗罗大陆": 10,
-      "周处除三害": 10,
-      "隐秘的角落": 8,
-      "满江红": 10,
-      "奥本海默": 10,
+      "周处除三害": 11,
+      "隐秘的角落": 10,
+      "满江红": 11,
+      "奥本海默": 11,
       "鱿鱼游戏": 10,
-      "山海情": 10
+      "山海情": 11
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-09 13:51:03",
-    "config_sites": 10,
+    "rebuilt_at": "2026-12-10 17:40:30",
+    "config_sites": 11,
     "config_parses": 12,
     "auto": {
       "source": "ci-auto（GitHub Actions 海外机房）",
@@ -97,8 +97,8 @@
       "local_fresh": false,
       "locked_out": 8,
       "ci_extra_keep_blocked": 3,
-      "events_today": 0,
-      "keep_sites": 10,
+      "events_today": 1,
+      "keep_sites": 11,
       "keep_parses": 12
     }
   }
