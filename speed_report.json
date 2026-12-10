@@ -1,56 +1,56 @@
 {
-  "checked_at": "2026-12-09 12:04:49",
+  "checked_at": "2026-12-10 12:03:20",
   "scores": {
-    "ghfast": 4.061,
-    "gh-proxy": 0.994,
+    "ghfast": 4.624,
+    "gh-proxy": 1.856,
     "raw": null
   },
   "details": {
     "ghfast": {
       "jar/spider.jar": {
-        "cache_median_s": 4.815,
+        "cache_median_s": 5.442,
         "cache_samples": [
-          2.207,
-          7.423,
-          20.003,
-          1.878
+          7.258,
+          1.959,
+          3.626,
+          20.012
         ],
-        "origin_s": 6.666,
+        "origin_s": 1.962,
         "weight": 0.8
       },
       "config_all.json": {
-        "cache_median_s": 1.046,
+        "cache_median_s": 1.351,
         "cache_samples": [
-          1.186,
-          0.963,
-          1.07,
-          1.021
+          1.167,
+          1.016,
+          1.535,
+          1.857
         ],
-        "origin_s": 1.135,
+        "origin_s": 1.119,
         "weight": 0.2
       }
     },
     "gh-proxy": {
       "jar/spider.jar": {
-        "cache_median_s": 1.071,
+        "cache_median_s": 2.129,
         "cache_samples": [
-          1.343,
-          0.796,
-          0.803,
-          1.34
+          6.6,
+          1.035,
+          3.223,
+          0.779
         ],
-        "origin_s": 1.462,
+        "origin_s": 0.882,
         "weight": 0.8
       },
       "config_all.json": {
-        "cache_median_s": 0.685,
+        "cache_median_s": 0.763,
         "cache_samples": [
-          0.938,
-          0.706,
-          0.372,
-          0.664
+          0.666,
+          0.981,
+          0.86,
+          0.375
         ],
-        "origin_s": 0.38,
+        "origin_s": 0.731,
         "weight": 0.2
       }
     },
@@ -58,15 +58,12 @@
       "jar/spider.jar": "全部失败"
     }
   },
-  "current": "ghfast",
+  "current": "gh-proxy",
   "best": "gh-proxy",
-  "gain": 0.7552,
-  "streak": 2,
-  "candidate": "gh-proxy",
-  "streak_days": [
-    "2026-12-08",
-    "2026-12-09"
-  ],
-  "decision": "切换 → gh-proxy（2天窗口内 2 个自然日快 75.5%）",
+  "gain": 0.0,
+  "streak": 0,
+  "candidate": null,
+  "streak_days": [],
+  "decision": "保持（最快即当前）",
   "dry_run": false
 }
