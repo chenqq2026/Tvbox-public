@@ -1,56 +1,56 @@
 {
-  "checked_at": "2026-12-10 12:03:20",
+  "checked_at": "2026-12-11 12:05:14",
   "scores": {
-    "ghfast": 4.624,
-    "gh-proxy": 1.856,
+    "ghfast": 10.277,
+    "gh-proxy": 0.827,
     "raw": null
   },
   "details": {
     "ghfast": {
       "jar/spider.jar": {
-        "cache_median_s": 5.442,
+        "cache_median_s": 12.388,
         "cache_samples": [
-          7.258,
-          1.959,
-          3.626,
-          20.012
+          4.776,
+          20.001,
+          3.645,
+          20.007
         ],
-        "origin_s": 1.962,
+        "origin_s": 20.005,
         "weight": 0.8
       },
       "config_all.json": {
-        "cache_median_s": 1.351,
+        "cache_median_s": 1.831,
         "cache_samples": [
-          1.167,
-          1.016,
-          1.535,
-          1.857
+          2.621,
+          1.123,
+          1.663,
+          1.999
         ],
-        "origin_s": 1.119,
+        "origin_s": 1.033,
         "weight": 0.2
       }
     },
     "gh-proxy": {
       "jar/spider.jar": {
-        "cache_median_s": 2.129,
+        "cache_median_s": 0.943,
         "cache_samples": [
-          6.6,
-          1.035,
-          3.223,
-          0.779
+          1.113,
+          0.774,
+          0.77,
+          1.124
         ],
-        "origin_s": 0.882,
+        "origin_s": 0.797,
         "weight": 0.8
       },
       "config_all.json": {
-        "cache_median_s": 0.763,
+        "cache_median_s": 0.364,
         "cache_samples": [
-          0.666,
-          0.981,
-          0.86,
-          0.375
+          0.722,
+          0.356,
+          0.362,
+          0.365
         ],
-        "origin_s": 0.731,
+        "origin_s": 0.36,
         "weight": 0.2
       }
     },
