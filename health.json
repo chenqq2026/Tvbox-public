@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-10 17:40:05",
+  "updated": "2026-12-11 19:03:21",
   "jar": {
-    "md5": "32b8a984bb4b303504fcf552c76fbbfc",
+    "md5": "ace1ab7192d06f9b897e6da908d2aa63",
     "size_mb": 1.7,
     "declared_match": true,
-    "changed": false
+    "changed": true
   },
   "sites": {
-    "total": 159,
-    "cms": 23,
+    "total": 160,
+    "cms": 24,
     "spider": 135,
     "cms_dead_today": []
   },
   "parses": {
-    "total": 30,
-    "alive": 17,
-    "tested": 29
+    "total": 13,
+    "alive": 10,
+    "tested": 12
   },
   "live": {
     "lines": 507,
     "computed_lines": 507,
     "stale": false,
-    "channels": 350,
-    "measured_now": 197,
-    "inherited_kbps": 35,
+    "channels": 349,
+    "measured_now": 212,
+    "inherited_kbps": 17,
     "carry_alive": 4,
-    "carry_gone": 161,
-    "carry_kept": 157,
+    "carry_gone": 165,
+    "carry_kept": 158,
     "carry_expired": 0,
-    "median_kbps": 1280,
-    "p10_kbps": 395,
-    "slow_tagged": 53
+    "median_kbps": 1292,
+    "p10_kbps": 356,
+    "slow_tagged": 57
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -54,18 +54,15 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-10 17:40:30",
+    "probed_at": "2026-12-11 19:03:53",
     "evidence_age_days": 0.0,
     "passed": true,
-    "probe_sites": 19,
+    "probe_sites": 20,
     "keep_sites": 11,
     "keep_parses": 12,
     "zero_hit_sites": [
       "影视 • 天涯",
-      "🐉┃索尼┃高清·ok线路1",
-      "影视 • 卧龙资源[直连]",
-      "影视 • 金蝉",
-      "影视 • 小绵阳"
+      "🐉┃索尼┃高清·ok线路1"
     ],
     "keyword_stations": {
       "流浪地球": 11,
@@ -74,7 +71,7 @@
       "庆余年": 11,
       "繁花": 11,
       "哪吒": 11,
-      "封神": 10,
+      "封神": 11,
       "长安十二时辰": 9
     },
     "holdout_stations": {
@@ -88,16 +85,16 @@
       "山海情": 11
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-10 17:40:30",
+    "rebuilt_at": "2026-12-11 19:03:53",
     "config_sites": 11,
-    "config_parses": 12,
+    "config_parses": 5,
     "auto": {
       "source": "ci-auto（GitHub Actions 海外机房）",
       "local_baseline_at": "2026-11-06 16:22:23",
       "local_fresh": false,
       "locked_out": 8,
       "ci_extra_keep_blocked": 3,
-      "events_today": 1,
+      "events_today": 0,
       "keep_sites": 11,
       "keep_parses": 12
     }
