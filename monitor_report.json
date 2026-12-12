@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11 19:03:53",
+  "checked_at": "2026-12-12 19:11:47",
   "scope": "产物完整性 + 通道固化（CI 不做测速/不切通道）",
   "targets": [
     {
@@ -14,7 +14,7 @@
       "file": "config_lite.json",
       "field": "sites",
       "ok": true,
-      "count": 11
+      "count": 15
     },
     {
       "name": "应急 spare_juhe",

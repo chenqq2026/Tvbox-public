@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11 19:03:21",
+  "updated": "2026-12-12 19:10:45",
   "jar": {
-    "md5": "ace1ab7192d06f9b897e6da908d2aa63",
+    "md5": "8ff7932639139ed592c55aacec6b5bc0",
     "size_mb": 1.7,
     "declared_match": true,
     "changed": true
@@ -22,15 +22,15 @@
     "computed_lines": 507,
     "stale": false,
     "channels": 349,
-    "measured_now": 212,
-    "inherited_kbps": 17,
-    "carry_alive": 4,
-    "carry_gone": 165,
-    "carry_kept": 158,
+    "measured_now": 189,
+    "inherited_kbps": 36,
+    "carry_alive": 0,
+    "carry_gone": 163,
+    "carry_kept": 160,
     "carry_expired": 0,
-    "median_kbps": 1292,
-    "p10_kbps": 356,
-    "slow_tagged": 57
+    "median_kbps": 1180,
+    "p10_kbps": 345,
+    "slow_tagged": 62
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -54,39 +54,39 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-11 19:03:53",
+    "probed_at": "2026-12-12 19:11:47",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 20,
-    "keep_sites": 11,
+    "keep_sites": 15,
     "keep_parses": 12,
     "zero_hit_sites": [
       "影视 • 天涯",
       "🐉┃索尼┃高清·ok线路1"
     ],
     "keyword_stations": {
-      "流浪地球": 11,
-      "狂飙": 11,
-      "三体": 11,
-      "庆余年": 11,
-      "繁花": 11,
-      "哪吒": 11,
-      "封神": 11,
-      "长安十二时辰": 9
+      "流浪地球": 15,
+      "狂飙": 15,
+      "三体": 15,
+      "庆余年": 15,
+      "繁花": 15,
+      "哪吒": 14,
+      "封神": 15,
+      "长安十二时辰": 13
     },
     "holdout_stations": {
-      "甄嬛传": 10,
-      "斗罗大陆": 10,
-      "周处除三害": 11,
-      "隐秘的角落": 10,
-      "满江红": 11,
-      "奥本海默": 11,
-      "鱿鱼游戏": 10,
-      "山海情": 11
+      "甄嬛传": 13,
+      "斗罗大陆": 14,
+      "周处除三害": 15,
+      "隐秘的角落": 14,
+      "满江红": 14,
+      "奥本海默": 15,
+      "鱿鱼游戏": 14,
+      "山海情": 15
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-11 19:03:53",
-    "config_sites": 11,
+    "rebuilt_at": "2026-12-12 19:11:47",
+    "config_sites": 15,
     "config_parses": 5,
     "auto": {
       "source": "ci-auto（GitHub Actions 海外机房）",
@@ -94,8 +94,8 @@
       "local_fresh": false,
       "locked_out": 8,
       "ci_extra_keep_blocked": 3,
-      "events_today": 0,
-      "keep_sites": 11,
+      "events_today": 4,
+      "keep_sites": 15,
       "keep_parses": 12
     }
   }
