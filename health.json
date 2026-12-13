@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12 19:10:45",
+  "updated": "2026-12-13 17:15:18",
   "jar": {
-    "md5": "8ff7932639139ed592c55aacec6b5bc0",
+    "md5": "2656d2c42dbc2c3a6e0fa432b688375c",
     "size_mb": 1.7,
     "declared_match": true,
     "changed": true
@@ -18,19 +18,19 @@
     "tested": 12
   },
   "live": {
-    "lines": 507,
-    "computed_lines": 507,
+    "lines": 523,
+    "computed_lines": 523,
     "stale": false,
-    "channels": 349,
-    "measured_now": 189,
-    "inherited_kbps": 36,
-    "carry_alive": 0,
-    "carry_gone": 163,
-    "carry_kept": 160,
+    "channels": 365,
+    "measured_now": 195,
+    "inherited_kbps": 26,
+    "carry_alive": 6,
+    "carry_gone": 172,
+    "carry_kept": 166,
     "carry_expired": 0,
-    "median_kbps": 1180,
-    "p10_kbps": 345,
-    "slow_tagged": 62
+    "median_kbps": 1403,
+    "p10_kbps": 383,
+    "slow_tagged": 51
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -54,12 +54,12 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-12 19:11:47",
+    "probed_at": "2026-12-13 17:15:31",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 20,
     "keep_sites": 15,
-    "keep_parses": 12,
+    "keep_parses": 5,
     "zero_hit_sites": [
       "影视 • 天涯",
       "🐉┃索尼┃高清·ok线路1"
@@ -70,7 +70,7 @@
       "三体": 15,
       "庆余年": 15,
       "繁花": 15,
-      "哪吒": 14,
+      "哪吒": 15,
       "封神": 15,
       "长安十二时辰": 13
     },
@@ -81,11 +81,11 @@
       "隐秘的角落": 14,
       "满江红": 14,
       "奥本海默": 15,
-      "鱿鱼游戏": 14,
-      "山海情": 15
+      "鱿鱼游戏": 13,
+      "山海情": 14
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-12 19:11:47",
+    "rebuilt_at": "2026-12-13 17:15:31",
     "config_sites": 15,
     "config_parses": 5,
     "auto": {
@@ -94,9 +94,9 @@
       "local_fresh": false,
       "locked_out": 8,
       "ci_extra_keep_blocked": 3,
-      "events_today": 4,
+      "events_today": 0,
       "keep_sites": 15,
-      "keep_parses": 12
+      "keep_parses": 5
     }
   }
 }
