@@ -40,6 +40,7 @@ NXDOMAIN	drpy_js_NT动漫	动漫 | NT动漫[js]	www.ntdm8.com
 NXDOMAIN	drpy_js_NY影院	影视 | NY影院[js]	www.nycvod.com
 NXDOMAIN	drpy_js_欧帝影院	影视 | 欧帝影院[js]	www.odivod.com
 NXDOMAIN	drpy_js_朴樱影视	影视 | 朴樱影视[js]	www.pyys.top
+NXDOMAIN	drpy_js_秋霞影视	影视 | 秋霞影视[js]	www.qiuxia360.com
 NXDOMAIN	drpy_js_天天视频	起飞 | 天天视频[js]	www.ttsp.tv
 NXDOMAIN	drpy_js_西瓜影院	影视 | 西瓜影院[js]	www.uccomic.com
 NXDOMAIN	drpy_js_UM电影[V2]	影视 | UM电影[V2]	www.umkan.cc
