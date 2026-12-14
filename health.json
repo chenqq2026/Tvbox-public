@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-13 17:15:18",
+  "updated": "2026-12-14 17:37:36",
   "jar": {
-    "md5": "2656d2c42dbc2c3a6e0fa432b688375c",
+    "md5": "aa4bef14eaa44d7877930a9be347ccd1",
     "size_mb": 1.7,
     "declared_match": true,
     "changed": true
@@ -22,15 +22,15 @@
     "computed_lines": 523,
     "stale": false,
     "channels": 365,
-    "measured_now": 195,
-    "inherited_kbps": 26,
-    "carry_alive": 6,
+    "measured_now": 212,
+    "inherited_kbps": 27,
+    "carry_alive": 3,
     "carry_gone": 172,
-    "carry_kept": 166,
+    "carry_kept": 164,
     "carry_expired": 0,
-    "median_kbps": 1403,
-    "p10_kbps": 383,
-    "slow_tagged": 51
+    "median_kbps": 1500,
+    "p10_kbps": 408,
+    "slow_tagged": 49
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -54,7 +54,7 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-13 17:15:31",
+    "probed_at": "2026-12-14 17:37:49",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 20,
@@ -81,11 +81,11 @@
       "隐秘的角落": 14,
       "满江红": 14,
       "奥本海默": 15,
-      "鱿鱼游戏": 13,
-      "山海情": 14
+      "鱿鱼游戏": 14,
+      "山海情": 15
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-13 17:15:31",
+    "rebuilt_at": "2026-12-14 17:37:49",
     "config_sites": 15,
     "config_parses": 5,
     "auto": {
