@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20 07:58:27",
+  "updated": "2026-12-21 08:30:15",
   "jar": {
-    "md5": "35d80c1b3f91166cb3f05209218755db",
-    "size_mb": 1.7,
+    "md5": "b6467886886bbef2da3671ba85c72530",
+    "size_mb": 1.69,
     "declared_match": true,
     "changed": true
   },
@@ -21,21 +21,21 @@
     "lines": 523,
     "computed_lines": 523,
     "stale": false,
-    "channels": 362,
-    "measured_now": 208,
-    "inherited_kbps": 29,
-    "carry_alive": 5,
-    "carry_gone": 174,
-    "carry_kept": 169,
+    "channels": 363,
+    "measured_now": 225,
+    "inherited_kbps": 9,
+    "carry_alive": 2,
+    "carry_gone": 176,
+    "carry_kept": 171,
     "carry_expired": 0,
-    "median_kbps": 1512,
+    "median_kbps": 1594,
     "p10_kbps": 464,
     "slow_tagged": 42
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
     "ok": true,
-    "sites": 554,
+    "sites": 555,
     "lives": 17,
     "jar_mirrored": true,
     "jar_reused": false
@@ -54,48 +54,49 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-20 07:58:41",
+    "probed_at": "2026-12-21 08:30:39",
     "evidence_age_days": 0.0,
     "passed": true,
-    "probe_sites": 20,
-    "keep_sites": 15,
+    "probe_sites": 23,
+    "keep_sites": 14,
     "keep_parses": 5,
     "zero_hit_sites": [
       "影视 • 天涯",
-      "🐉┃索尼┃高清·ok线路1"
+      "🐉┃索尼┃高清·ok线路1",
+      "影视 • 率率[直连]"
     ],
     "keyword_stations": {
-      "流浪地球": 15,
-      "狂飙": 15,
-      "三体": 15,
-      "庆余年": 15,
-      "繁花": 15,
-      "哪吒": 15,
-      "封神": 15,
-      "长安十二时辰": 13
+      "流浪地球": 14,
+      "狂飙": 14,
+      "三体": 14,
+      "庆余年": 14,
+      "繁花": 14,
+      "哪吒": 14,
+      "封神": 14,
+      "长安十二时辰": 12
     },
     "holdout_stations": {
       "甄嬛传": 13,
-      "斗罗大陆": 14,
-      "周处除三害": 15,
-      "隐秘的角落": 14,
-      "满江红": 14,
-      "奥本海默": 15,
-      "鱿鱼游戏": 14,
-      "山海情": 15
+      "斗罗大陆": 13,
+      "周处除三害": 14,
+      "隐秘的角落": 13,
+      "满江红": 13,
+      "奥本海默": 14,
+      "鱿鱼游戏": 13,
+      "山海情": 14
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-20 07:58:41",
-    "config_sites": 15,
+    "rebuilt_at": "2026-12-21 08:30:39",
+    "config_sites": 14,
     "config_parses": 5,
     "auto": {
       "source": "ci-auto（GitHub Actions 海外机房）",
       "local_baseline_at": "2026-11-06 16:22:23",
       "local_fresh": false,
       "locked_out": 8,
-      "ci_extra_keep_blocked": 3,
+      "ci_extra_keep_blocked": 2,
       "events_today": 0,
-      "keep_sites": 15,
+      "keep_sites": 14,
       "keep_parses": 5
     }
   }
