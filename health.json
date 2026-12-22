@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21 08:30:15",
+  "updated": "2026-12-22 10:47:56",
   "jar": {
-    "md5": "b6467886886bbef2da3671ba85c72530",
-    "size_mb": 1.69,
+    "md5": "203eca880ed0453827e4bd1c3d0e8635",
+    "size_mb": 1.68,
     "declared_match": true,
     "changed": true
   },
@@ -18,19 +18,19 @@
     "tested": 12
   },
   "live": {
-    "lines": 523,
-    "computed_lines": 523,
+    "lines": 524,
+    "computed_lines": 524,
     "stale": false,
-    "channels": 363,
-    "measured_now": 225,
-    "inherited_kbps": 9,
-    "carry_alive": 2,
-    "carry_gone": 176,
-    "carry_kept": 171,
+    "channels": 364,
+    "measured_now": 208,
+    "inherited_kbps": 14,
+    "carry_alive": 4,
+    "carry_gone": 183,
+    "carry_kept": 181,
     "carry_expired": 0,
-    "median_kbps": 1594,
-    "p10_kbps": 464,
-    "slow_tagged": 42
+    "median_kbps": 1590,
+    "p10_kbps": 473,
+    "slow_tagged": 43
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -54,40 +54,40 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-21 08:30:39",
+    "probed_at": "2026-12-22 10:48:13",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 23,
-    "keep_sites": 14,
+    "keep_sites": 18,
     "keep_parses": 5,
     "zero_hit_sites": [
       "影视 • 天涯",
-      "🐉┃索尼┃高清·ok线路1",
-      "影视 • 率率[直连]"
+      "影视 • 率率[直连]",
+      "🐉┃索尼┃高清·ok线路1"
     ],
     "keyword_stations": {
-      "流浪地球": 14,
-      "狂飙": 14,
-      "三体": 14,
-      "庆余年": 14,
-      "繁花": 14,
-      "哪吒": 14,
-      "封神": 14,
-      "长安十二时辰": 12
+      "流浪地球": 18,
+      "狂飙": 18,
+      "三体": 18,
+      "庆余年": 18,
+      "繁花": 18,
+      "哪吒": 18,
+      "封神": 18,
+      "长安十二时辰": 15
     },
     "holdout_stations": {
-      "甄嬛传": 13,
-      "斗罗大陆": 13,
-      "周处除三害": 14,
-      "隐秘的角落": 13,
-      "满江红": 13,
-      "奥本海默": 14,
-      "鱿鱼游戏": 13,
-      "山海情": 14
+      "甄嬛传": 16,
+      "斗罗大陆": 17,
+      "周处除三害": 18,
+      "隐秘的角落": 17,
+      "满江红": 17,
+      "奥本海默": 18,
+      "鱿鱼游戏": 17,
+      "山海情": 18
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-21 08:30:39",
-    "config_sites": 14,
+    "rebuilt_at": "2026-12-22 10:48:13",
+    "config_sites": 18,
     "config_parses": 5,
     "auto": {
       "source": "ci-auto（GitHub Actions 海外机房）",
@@ -95,8 +95,8 @@
       "local_fresh": false,
       "locked_out": 8,
       "ci_extra_keep_blocked": 2,
-      "events_today": 0,
-      "keep_sites": 14,
+      "events_today": 4,
+      "keep_sites": 18,
       "keep_parses": 5
     }
   }
