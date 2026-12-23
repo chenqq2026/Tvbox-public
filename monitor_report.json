@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22 10:48:13",
+  "checked_at": "2026-12-23 09:29:21",
   "scope": "产物完整性 + 通道固化（CI 不做测速/不切通道）",
   "targets": [
     {
@@ -7,7 +7,7 @@
       "file": "config_all.json",
       "field": "sites",
       "ok": true,
-      "count": 161
+      "count": 160
     },
     {
       "name": "精简 config_lite",
@@ -35,7 +35,7 @@
       "file": "live_verified.m3u",
       "field": "lines",
       "ok": true,
-      "count": 524
+      "count": 523
     },
     {
       "name": "多仓壳 config",

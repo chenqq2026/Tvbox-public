@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-22 10:47:56",
+  "updated": "2026-12-23 09:29:02",
   "jar": {
-    "md5": "203eca880ed0453827e4bd1c3d0e8635",
+    "md5": "a986f2d3fd4eab9180ec2bb66c9c9d8c",
     "size_mb": 1.68,
     "declared_match": true,
     "changed": true
   },
   "sites": {
-    "total": 161,
+    "total": 160,
     "cms": 24,
-    "spider": 136,
+    "spider": 135,
     "cms_dead_today": []
   },
   "parses": {
@@ -18,19 +18,19 @@
     "tested": 12
   },
   "live": {
-    "lines": 524,
-    "computed_lines": 524,
+    "lines": 523,
+    "computed_lines": 523,
     "stale": false,
     "channels": 364,
-    "measured_now": 208,
-    "inherited_kbps": 14,
-    "carry_alive": 4,
+    "measured_now": 176,
+    "inherited_kbps": 48,
+    "carry_alive": 8,
     "carry_gone": 183,
-    "carry_kept": 181,
+    "carry_kept": 183,
     "carry_expired": 0,
-    "median_kbps": 1590,
-    "p10_kbps": 473,
-    "slow_tagged": 43
+    "median_kbps": 1354,
+    "p10_kbps": 464,
+    "slow_tagged": 49
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -54,7 +54,7 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-22 10:48:13",
+    "probed_at": "2026-12-23 09:29:21",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 23,
@@ -62,8 +62,9 @@
     "keep_parses": 5,
     "zero_hit_sites": [
       "影视 • 天涯",
+      "🐉┃索尼┃高清·ok线路1",
       "影视 • 率率[直连]",
-      "🐉┃索尼┃高清·ok线路1"
+      "影视 • 非凡[直连]"
     ],
     "keyword_stations": {
       "流浪地球": 18,
@@ -86,7 +87,7 @@
       "山海情": 18
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-22 10:48:13",
+    "rebuilt_at": "2026-12-23 09:29:21",
     "config_sites": 18,
     "config_parses": 5,
     "auto": {
@@ -94,8 +95,8 @@
       "local_baseline_at": "2026-11-06 16:22:23",
       "local_fresh": false,
       "locked_out": 8,
-      "ci_extra_keep_blocked": 2,
-      "events_today": 4,
+      "ci_extra_keep_blocked": 1,
+      "events_today": 0,
       "keep_sites": 18,
       "keep_parses": 5
     }
