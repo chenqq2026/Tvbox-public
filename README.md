@@ -7,7 +7,7 @@ TVBox / FongMi 影视 / OK影视 的配置源。**每天北京时间 05:17 由 G
 ## ★ 唯一推荐地址（填这一个，以后不用再换）
 
 ```
-https://ghfast.top/https://raw.githubusercontent.com/chenqq2026/Tvbox-public/main/config_all.json
+https://gh-proxy.com/https://raw.githubusercontent.com/chenqq2026/Tvbox-public/main/config_all.json
 ```
 
 > **地址固定不变，后台自动保持最快**：配置内部指向的 spider.jar（1.7MB，真正的点开慢瓶颈）由
@@ -23,13 +23,13 @@ https://ghfast.top/https://raw.githubusercontent.com/chenqq2026/Tvbox-public/mai
 ### 主地址（单仓，推荐）
 
 ```
-https://ghfast.top/https://raw.githubusercontent.com/chenqq2026/Tvbox-public/main/config_all.json
+https://gh-proxy.com/https://raw.githubusercontent.com/chenqq2026/Tvbox-public/main/config_all.json
 ```
 
 ### 精简版地址（可选，与主地址并行对比用）
 
 ```
-https://ghfast.top/https://raw.githubusercontent.com/chenqq2026/Tvbox-public/main/config_lite.json
+https://gh-proxy.com/https://raw.githubusercontent.com/chenqq2026/Tvbox-public/main/config_lite.json
 ```
 
 只保留**实测能搜到片的 10 个直连站 + 9 个可用解析器**，直播 / EPG / jar / 规则与主配置逐项相同。
@@ -37,16 +37,16 @@ https://ghfast.top/https://raw.githubusercontent.com/chenqq2026/Tvbox-public/mai
 
 ### 备用加速通道（内容完全相同，只换开头域名）
 
-`ghfast.top` 抽风时，把地址开头的 `https://ghfast.top/` 换成下表任意一个，
+`gh-proxy.com` 抽风时，把地址开头的 `https://gh-proxy.com/` 换成下表可用通道，
 **后面整段路径一个字都不要改**：
 
 | 通道 | 主配置 | 备用聚合 | 直播 m3u | jar | 备注 |
 |---|---|---|---|---|---|
-| `ghfast.top` | 🟢 1.0s | 🟢 3.0s | 🟢 2.3s | 🟢 1.9s | **首选**，jar 最快 |
-| `gh-proxy.com` | 🟢 0.8s | 🟢 2.6s | 🟢 3.9s | 🟢 3.2s | 次选，与首选基本持平 |
-| `ghproxy.cc` | 🟢 2.6s | 🟢 4.5s | 🟢 5.8s | 🟢 4.1s | 备选 |
-| `ghproxy.net` | 🟢 1.3s | 🟢 2.0s | 🟢 5.8s | 🟡 59.4s | 拉配置行，拉 jar 很慢 |
-| `cdn.jsdelivr.net/gh/chenqq2026/Tvbox-public@main/` | 🟢 2.4s | 🟢 3.0s | 🔴 超时 | 🔴 失败 | 最后备选，见下方警告 |
+| `gh-proxy.com` | 🟢 0.8s | 🟢 2.6s | 🟢 3.9s | 🟢 3.2s | **首选**，地址栏与 jar 通道；12-24 实测主配置 0.36s、精简版 0.74s |
+| `ghproxy.net` | 🟢 1.3s | 🟢 2.0s | 🟢 5.8s | 🟡 59.4s | 备用，拉配置行、拉 jar 慢（12-24 实测主配置 3.17s） |
+| `cdn.jsdelivr.net/gh/chenqq2026/Tvbox-public@main/` | 🟢 2.4s | 🟢 3.0s | 🔴 超时 | 🔴 失败 | 最后备选，见下方警告（12-24 实测 1.75s） |
+| ~~`ghfast.top`~~ | 🔴 失效 | 🔴 失效 | 🔴 失效 | 🔴 失效 | 2026-12-24 起域名 NXDOMAIN，勿再使用 |
+| ~~`ghproxy.cc`~~ | 🔴 失败 | — | — | — | 2026-12-24 实测拉不到 |
 
 以 `gh-proxy.com` 为例（备用聚合同理）：
 
@@ -60,10 +60,10 @@ https://gh-proxy.com/https://raw.githubusercontent.com/chenqq2026/Tvbox-public/m
 > ③ CDN 缓存 12 小时 + 客户端缓存 7 天，配置每天更新，用它会出现「明明更新了盒子上还是旧的」，
 > 很容易误判成自动更新失效。
 
-> 实测时间 2026-11-05 11:24（11-04 也测过一轮）。这类公益代理负载波动大，
-> 前一天 ghfast.top 拉主配置还要 7.0s，今天就降到 1.0s——数值只作相对参考，
-> 排名也会轮换。真正影响体验的是 jar 下载速度（TVBox 启动/更新时拉 1.84MB），
-> 哪个通道 jar 快就用哪个当主。
+> 上表绿色数值为 2026-11-05 11:24 的历史实测（11-04 也测过一轮），仅作相对参考；
+> 2026-12-24 国内直连复核结果写在备注列。这类公益代理负载波动大，排名也会轮换，
+> 真正影响体验的是 jar 下载速度（TVBox 启动/更新时拉 1.84MB），
+> 地址栏保持固定、配置内部 jar 通道由本机每日测速自动防抖切换。
 
 ---
 
@@ -161,8 +161,8 @@ https://gh-proxy.com/https://raw.githubusercontent.com/chenqq2026/Tvbox-public/m
 **Q：提示「解析配置失败」**
 1. 先确认用的是 `config_all.json`（单仓）。`config.json` 是多仓格式，部分壳不认。
 2. 再重试 2 次——gh-proxy 偶发瞬断，TVBox 拉取那一刻断了就会报这个。
-3. 还不行换备用通道，把开头的 `gh-proxy.com` 换成 `ghfast.top` / `ghproxy.cc` / `ghproxy.net`
-   任意一个，后面路径不动（见「一、导入地址」的通道表）。
+3. 还不行换备用通道，把开头的 `gh-proxy.com` 换成 `ghproxy.net`（应急可用 `cdn.jsdelivr.net`，
+   但拉不到 jar/直播），后面路径不动（见「一、导入地址」的通道表）。
 
 **Q：能进配置，但点开站点没反应 / 一直转圈**
 大概率是 spider 引擎没加载。到 `health.json` 看 `jar.declared_match` 是否为 `true`；

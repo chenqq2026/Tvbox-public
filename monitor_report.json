@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24 09:33:59",
+  "checked_at": "2026-12-24 11:51:28",
   "scope": "产物完整性 + 通道固化（CI 不做测速/不切通道）",
   "targets": [
     {
@@ -49,7 +49,7 @@
     {
       "file": "config.json",
       "kind": "地址栏",
-      "expect": "ghfast.top",
+      "expect": "gh-proxy.com",
       "urls": 3,
       "off_channel": 0
     },

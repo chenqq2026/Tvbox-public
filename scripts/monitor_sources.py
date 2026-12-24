@@ -7,7 +7,7 @@
 1. 产物完整性：4 个对外订阅地址对应的本地文件是否存在、JSON 是否合法、
    关键字段是否齐全（sites / lives / urls）、数量是否跌破安全下限。
 2. 通道固化校验（两类分开，2026-11-27 重构）：
-   - 地址栏：config.json 的 urls 必须固定指向 ghfast.top（用户盒子填的入口，
+   - 地址栏：config.json 的 urls 必须固定指向 gh-proxy.com（用户盒子填的入口，
      永不随测速变；变了会导致盒子缓存失效）。
    - jar 通道：各配置里的 spider.jar 地址必须指向当前最优通道 JAR_HOST
      （由本机国内测速脚本 auto_fastest.py 写入，CI 只校验不决策）。
@@ -21,7 +21,7 @@ import json
 import os
 import sys
 
-ADDRESS_HOST = "ghfast.top"   # 地址栏固定通道：永不改，用户盒子填的就是这个
+ADDRESS_HOST = "gh-proxy.com"   # 地址栏固定通道：永不随测速改，用户盒子填的就是这个
 GHFAST = "gh-proxy.com"       # 当前 jar 通道：由 auto_fastest.py 测速后写入（变量名沿用）
 REPORT = "monitor_report.json"
 
@@ -62,7 +62,7 @@ for label, fn, field, floor in TARGETS:
         problems.append(f"{label}: {row['reason']}")
     rows.append(row)
 
-# 通道固化校验：地址栏固定 ghfast.top，jar 通道走当前最优 GHFAST，两者分开判。
+# 通道固化校验：地址栏固定 gh-proxy.com，jar 通道走当前最优 GHFAST，两者分开判。
 def _check(urls, host):
     return [u for u in urls if "raw.githubusercontent" in u and host not in u]
 

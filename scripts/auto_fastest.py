@@ -4,7 +4,7 @@
 设计红线（与 CI 侧 monitor_sources.py 分工）：
 - 本机（国内网络）测速才对电视盒有意义；CI 海外机房测国内加速通道会系统性误判。
 - **地址栏固定不变**：用户填进盒子的订阅入口（README 推荐地址 + config.json 的 urls）
-  永远指向 ghfast.top，绝不随测速改动——盒子缓存反复失效比慢 0.3s 更糟，
+  永远指向 gh-proxy.com，绝不随测速改动——盒子缓存反复失效比慢 0.3s 更糟，
   而且地址栏拉的是几十 KB 小文件，速度差异可忽略。真正的瓶颈是 1.7MB 的 jar。
 - 只切**配置内部 spider.jar 的通道**：改各 config 的 spider 字段 + CI 生成脚本的
   SELF_PROXY + 监控脚本的校验常量，让盒子每次拉到的配置里 jar 都走当前最优通道。
@@ -33,6 +33,7 @@ import urllib.request
 # ---- 通道定义（前缀，指向本仓库 raw）----
 RAW = "https://raw.githubusercontent.com/chenqq2026/Tvbox-public/main/"
 CHANNELS = {
+    # ghfast.top 自 2026-12-24 起 NXDOMAIN，保留此通道仅作对照，不代表可用地址栏
     "ghfast":   "https://ghfast.top/" + RAW,
     "gh-proxy": "https://gh-proxy.com/" + RAW,
     "raw":      RAW,
@@ -171,7 +172,7 @@ def save_state(s):
 # 地址栏固定前缀：用户填进盒子的订阅入口，永不随测速改变。
 # 只改配置内部 spider.jar 的通道，故替换时必须锚定到 "…/jar/" 这一段，
 # 绝不能用裸前缀全局替换——那会把 config.json 的 urls 和 README 的地址栏一起改掉。
-ADDRESS_PREFIX = CHANNELS["ghfast"]          # 仅供文档/断言，switch 不碰
+ADDRESS_PREFIX = CHANNELS["gh-proxy"]        # 仅供文档/断言，switch 不碰
 JAR_SUFFIX = "jar/"                          # spider.jar / spare_spider.jar 共同路径
 
 
@@ -185,7 +186,7 @@ def switch_channel(new):
 
     旧实现用裸前缀 old 对全文 replace，有两个 bug：
       1) config.json 的 urls、README 地址栏被一起改（违背"地址栏固定"承诺）；
-      2) 生成脚本里是短常量 SELF_PROXY="https://ghfast.top/"，与完整 old 匹配不上，
+      2) 生成脚本里是短常量 SELF_PROXY="<单域名前缀>"，与完整 old 匹配不上，
          导致 CI 每天 05:17 重建又把 jar 写回旧通道，切换活不过一天。
     这里分别用【锚定 jar 路径】和【正则匹配短常量】修正。
     """
@@ -225,7 +226,7 @@ def switch_channel(new):
         open(fn, "w", encoding="utf-8", newline="\n").write(s2)
         changed.append(fn)
 
-    # 4) 地址栏（README.md / config.json）刻意不动——固定 ghfast.top。
+    # 4) 地址栏（README.md / config.json）刻意不动——固定 gh-proxy.com。
     return changed
 
 
