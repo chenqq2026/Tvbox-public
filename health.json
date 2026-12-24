@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23 09:29:02",
+  "updated": "2026-12-24 09:33:41",
   "jar": {
-    "md5": "a986f2d3fd4eab9180ec2bb66c9c9d8c",
-    "size_mb": 1.68,
+    "md5": "f30709a53c0cddd1504477a50e6b7db2",
+    "size_mb": 1.69,
     "declared_match": true,
     "changed": true
   },
@@ -18,24 +18,24 @@
     "tested": 12
   },
   "live": {
-    "lines": 523,
-    "computed_lines": 523,
+    "lines": 525,
+    "computed_lines": 525,
     "stale": false,
     "channels": 364,
-    "measured_now": 176,
-    "inherited_kbps": 48,
-    "carry_alive": 8,
-    "carry_gone": 183,
-    "carry_kept": 183,
+    "measured_now": 170,
+    "inherited_kbps": 38,
+    "carry_alive": 4,
+    "carry_gone": 198,
+    "carry_kept": 192,
     "carry_expired": 0,
-    "median_kbps": 1354,
-    "p10_kbps": 464,
-    "slow_tagged": 49
+    "median_kbps": 1318,
+    "p10_kbps": 442,
+    "slow_tagged": 55
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
     "ok": true,
-    "sites": 555,
+    "sites": 556,
     "lives": 17,
     "jar_mirrored": true,
     "jar_reused": false
@@ -54,7 +54,7 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-23 09:29:21",
+    "probed_at": "2026-12-24 09:33:59",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 23,
@@ -62,9 +62,8 @@
     "keep_parses": 5,
     "zero_hit_sites": [
       "影视 • 天涯",
-      "🐉┃索尼┃高清·ok线路1",
       "影视 • 率率[直连]",
-      "影视 • 非凡[直连]"
+      "🐉┃索尼┃高清·ok线路1"
     ],
     "keyword_stations": {
       "流浪地球": 18,
@@ -87,7 +86,7 @@
       "山海情": 18
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-23 09:29:21",
+    "rebuilt_at": "2026-12-24 09:33:59",
     "config_sites": 18,
     "config_parses": 5,
     "auto": {
@@ -95,7 +94,7 @@
       "local_baseline_at": "2026-11-06 16:22:23",
       "local_fresh": false,
       "locked_out": 8,
-      "ci_extra_keep_blocked": 1,
+      "ci_extra_keep_blocked": 2,
       "events_today": 0,
       "keep_sites": 18,
       "keep_parses": 5
