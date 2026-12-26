@@ -1,34 +1,36 @@
 {
-  "updated": "2026-12-25 09:25:59",
+  "updated": "2026-12-26 09:17:43",
   "jar": {
-    "md5": "979a0f38641dc90f27fcb0f1209cf025",
+    "md5": "0bee965f16e9128829fab50d6fa1d873",
     "size_mb": 1.69,
     "declared_match": true,
     "changed": true
   },
   "sites": {
-    "total": 162,
-    "cms": 24,
+    "total": 161,
+    "cms": 23,
     "spider": 137,
-    "cms_dead_today": []
+    "cms_dead_today": [
+      "🦚360┃采集·荐片"
+    ]
   },
   "parses": {
     "total": 13,
-    "alive": 10,
+    "alive": 9,
     "tested": 12
   },
   "live": {
-    "lines": 525,
-    "computed_lines": 525,
+    "lines": 524,
+    "computed_lines": 524,
     "stale": false,
-    "channels": 363,
-    "measured_now": 209,
-    "inherited_kbps": 9,
-    "carry_alive": 7,
-    "carry_gone": 185,
-    "carry_kept": 184,
+    "channels": 362,
+    "measured_now": 198,
+    "inherited_kbps": 28,
+    "carry_alive": 5,
+    "carry_gone": 183,
+    "carry_kept": 179,
     "carry_expired": 0,
-    "median_kbps": 1573,
+    "median_kbps": 1594,
     "p10_kbps": 464,
     "slow_tagged": 42
   },
@@ -54,7 +56,7 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-25 09:26:25",
+    "probed_at": "2026-12-26 09:18:45",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 23,
@@ -62,22 +64,22 @@
     "keep_parses": 5,
     "zero_hit_sites": [
       "影视 • 天涯",
-      "影视 • 率率[直连]",
-      "🐉┃索尼┃高清·ok线路1"
+      "🐉┃索尼┃高清·ok线路1",
+      "影视 • 率率[直连]"
     ],
     "keyword_stations": {
       "流浪地球": 18,
       "狂飙": 18,
-      "三体": 18,
-      "庆余年": 18,
+      "三体": 17,
+      "庆余年": 17,
       "繁花": 18,
-      "哪吒": 18,
-      "封神": 18,
+      "哪吒": 17,
+      "封神": 17,
       "长安十二时辰": 15
     },
     "holdout_stations": {
       "甄嬛传": 16,
-      "斗罗大陆": 17,
+      "斗罗大陆": 16,
       "周处除三害": 18,
       "隐秘的角落": 17,
       "满江红": 17,
@@ -86,7 +88,7 @@
       "山海情": 18
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-25 09:26:25",
+    "rebuilt_at": "2026-12-26 09:18:45",
     "config_sites": 18,
     "config_parses": 5,
     "auto": {
