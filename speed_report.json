@@ -1,56 +1,35 @@
 {
-  "checked_at": "2026-12-11 12:05:14",
+  "checked_at": "2026-12-28 15:56:51",
   "scores": {
-    "ghfast": 10.277,
-    "gh-proxy": 0.827,
+    "ghfast": null,
+    "gh-proxy": 9.628,
     "raw": null
   },
   "details": {
     "ghfast": {
-      "jar/spider.jar": {
-        "cache_median_s": 12.388,
-        "cache_samples": [
-          4.776,
-          20.001,
-          3.645,
-          20.007
-        ],
-        "origin_s": 20.005,
-        "weight": 0.8
-      },
-      "config_all.json": {
-        "cache_median_s": 1.831,
-        "cache_samples": [
-          2.621,
-          1.123,
-          1.663,
-          1.999
-        ],
-        "origin_s": 1.033,
-        "weight": 0.2
-      }
+      "jar/spider.jar": "全部失败"
     },
     "gh-proxy": {
       "jar/spider.jar": {
-        "cache_median_s": 0.943,
+        "cache_median_s": 11.686,
         "cache_samples": [
-          1.113,
-          0.774,
-          0.77,
-          1.124
+          18.557,
+          5.089,
+          2.377,
+          18.282
         ],
-        "origin_s": 0.797,
+        "origin_s": 18.586,
         "weight": 0.8
       },
       "config_all.json": {
-        "cache_median_s": 0.364,
+        "cache_median_s": 1.399,
         "cache_samples": [
-          0.722,
-          0.356,
-          0.362,
-          0.365
+          0.975,
+          1.46,
+          1.337,
+          1.842
         ],
-        "origin_s": 0.36,
+        "origin_s": 0.588,
         "weight": 0.2
       }
     },
