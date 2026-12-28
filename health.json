@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-27 08:50:29",
+  "updated": "2026-12-28 09:09:54",
   "jar": {
-    "md5": "e0f7a48eceb1ae8362355dcee6f226a5",
+    "md5": "ac635ea1564b1ca2d5ab6b65b0c4c3b9",
     "size_mb": 1.69,
     "declared_match": true,
     "changed": true
   },
   "sites": {
-    "total": 162,
+    "total": 161,
     "cms": 24,
-    "spider": 137,
+    "spider": 136,
     "cms_dead_today": []
   },
   "parses": {
@@ -18,25 +18,25 @@
     "tested": 12
   },
   "live": {
-    "lines": 524,
-    "computed_lines": 524,
+    "lines": 523,
+    "computed_lines": 523,
     "stale": false,
-    "channels": 362,
-    "measured_now": 209,
-    "inherited_kbps": 14,
+    "channels": 361,
+    "measured_now": 189,
+    "inherited_kbps": 34,
     "carry_alive": 4,
-    "carry_gone": 187,
-    "carry_kept": 182,
+    "carry_gone": 182,
+    "carry_kept": 180,
     "carry_expired": 0,
-    "median_kbps": 1394,
-    "p10_kbps": 436,
-    "slow_tagged": 46
+    "median_kbps": 1332,
+    "p10_kbps": 418,
+    "slow_tagged": 48
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
     "ok": true,
-    "sites": 556,
-    "lives": 17,
+    "sites": 624,
+    "lives": 16,
     "jar_mirrored": true,
     "jar_reused": false
   },
@@ -54,39 +54,39 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-27 08:51:03",
+    "probed_at": "2026-12-28 09:11:06",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 23,
     "keep_sites": 18,
     "keep_parses": 5,
     "zero_hit_sites": [
-      "影视 • 率率[直连]",
       "影视 • 天涯",
+      "影视 • 率率[直连]",
       "🐉┃索尼┃高清·ok线路1"
     ],
     "keyword_stations": {
-      "流浪地球": 18,
+      "流浪地球": 17,
       "狂飙": 18,
-      "三体": 18,
-      "庆余年": 18,
-      "繁花": 18,
+      "三体": 17,
+      "庆余年": 17,
+      "繁花": 17,
       "哪吒": 18,
       "封神": 18,
       "长安十二时辰": 15
     },
     "holdout_stations": {
       "甄嬛传": 16,
-      "斗罗大陆": 17,
+      "斗罗大陆": 16,
       "周处除三害": 18,
       "隐秘的角落": 17,
       "满江红": 17,
       "奥本海默": 18,
-      "鱿鱼游戏": 17,
+      "鱿鱼游戏": 16,
       "山海情": 18
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-27 08:51:03",
+    "rebuilt_at": "2026-12-28 09:11:06",
     "config_sites": 18,
     "config_parses": 5,
     "auto": {
