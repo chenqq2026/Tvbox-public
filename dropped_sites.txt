@@ -33,6 +33,7 @@ NXDOMAIN	drpy_js_兰花影院	起飞 | 兰花影院[js]	www.lanhuatv.com
 NXDOMAIN	drpy_js_落攻阁影视	影视 | 落攻阁影视[js]	www.lggys.com
 NXDOMAIN	drpy_js_落攻阁影视[V2]	影视 | 落攻阁影视[V2]	www.lggys.com
 NXDOMAIN	drpy_js_凌云影视	影视 | 凌云影视[js]	www.lingyun.in
+NXDOMAIN	drpy_js_奇妙搜[夸]	夸克 | 奇妙搜[js]	www.magicalsearch.top
 NXDOMAIN	drpy_js_美视网	影视 | 美视网[js]	www.mgtv.fun
 NXDOMAIN	drpy_js_米爱影视	影视 | 米爱影视[js]	www.miai.cc
 NXDOMAIN	drpy_js_农民	影视 | 农民影视[js]	www.nmddd.com
