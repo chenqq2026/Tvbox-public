@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-28 09:09:54",
+  "updated": "2026-12-29 11:48:40",
   "jar": {
     "md5": "ac635ea1564b1ca2d5ab6b65b0c4c3b9",
     "size_mb": 1.69,
     "declared_match": true,
-    "changed": true
+    "changed": false
   },
   "sites": {
     "total": 161,
@@ -18,19 +18,19 @@
     "tested": 12
   },
   "live": {
-    "lines": 523,
-    "computed_lines": 523,
+    "lines": 525,
+    "computed_lines": 525,
     "stale": false,
-    "channels": 361,
-    "measured_now": 189,
-    "inherited_kbps": 34,
-    "carry_alive": 4,
-    "carry_gone": 182,
-    "carry_kept": 180,
+    "channels": 362,
+    "measured_now": 195,
+    "inherited_kbps": 27,
+    "carry_alive": 7,
+    "carry_gone": 170,
+    "carry_kept": 167,
     "carry_expired": 0,
-    "median_kbps": 1332,
-    "p10_kbps": 418,
-    "slow_tagged": 48
+    "median_kbps": 1290,
+    "p10_kbps": 412,
+    "slow_tagged": 47
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -54,7 +54,7 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-28 09:11:06",
+    "probed_at": "2026-12-29 11:49:04",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 23,
@@ -66,27 +66,27 @@
       "🐉┃索尼┃高清·ok线路1"
     ],
     "keyword_stations": {
-      "流浪地球": 17,
+      "流浪地球": 18,
       "狂飙": 18,
-      "三体": 17,
-      "庆余年": 17,
-      "繁花": 17,
+      "三体": 18,
+      "庆余年": 18,
+      "繁花": 18,
       "哪吒": 18,
       "封神": 18,
       "长安十二时辰": 15
     },
     "holdout_stations": {
       "甄嬛传": 16,
-      "斗罗大陆": 16,
+      "斗罗大陆": 17,
       "周处除三害": 18,
       "隐秘的角落": 17,
       "满江红": 17,
       "奥本海默": 18,
-      "鱿鱼游戏": 16,
+      "鱿鱼游戏": 17,
       "山海情": 18
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-28 09:11:06",
+    "rebuilt_at": "2026-12-29 11:49:04",
     "config_sites": 18,
     "config_parses": 5,
     "auto": {
