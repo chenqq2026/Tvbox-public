@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29 11:48:40",
+  "updated": "2026-12-30 10:00:34",
   "jar": {
-    "md5": "ac635ea1564b1ca2d5ab6b65b0c4c3b9",
+    "md5": "551f688cb0134219eb6bb5a56ee18d5c",
     "size_mb": 1.69,
     "declared_match": true,
-    "changed": false
+    "changed": true
   },
   "sites": {
     "total": 161,
@@ -21,16 +21,16 @@
     "lines": 525,
     "computed_lines": 525,
     "stale": false,
-    "channels": 362,
-    "measured_now": 195,
-    "inherited_kbps": 27,
-    "carry_alive": 7,
-    "carry_gone": 170,
-    "carry_kept": 167,
+    "channels": 363,
+    "measured_now": 194,
+    "inherited_kbps": 33,
+    "carry_alive": 5,
+    "carry_gone": 186,
+    "carry_kept": 180,
     "carry_expired": 0,
-    "median_kbps": 1290,
-    "p10_kbps": 412,
-    "slow_tagged": 47
+    "median_kbps": 1518,
+    "p10_kbps": 464,
+    "slow_tagged": 40
   },
   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
   "spare": {
@@ -54,7 +54,7 @@
   },
   "lite": {
     "enabled": true,
-    "probed_at": "2026-12-29 11:49:04",
+    "probed_at": "2026-12-30 10:00:56",
     "evidence_age_days": 0.0,
     "passed": true,
     "probe_sites": 23,
@@ -72,12 +72,12 @@
       "庆余年": 18,
       "繁花": 18,
       "哪吒": 18,
-      "封神": 18,
+      "封神": 17,
       "长安十二时辰": 15
     },
     "holdout_stations": {
       "甄嬛传": 16,
-      "斗罗大陆": 17,
+      "斗罗大陆": 16,
       "周处除三害": 18,
       "隐秘的角落": 17,
       "满江红": 17,
@@ -86,7 +86,7 @@
       "山海情": 18
     },
     "config_ok": true,
-    "rebuilt_at": "2026-12-29 11:49:04",
+    "rebuilt_at": "2026-12-30 10:00:56",
     "config_sites": 18,
     "config_parses": 5,
     "auto": {
